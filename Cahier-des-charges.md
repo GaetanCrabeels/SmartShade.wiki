@@ -13,4 +13,4 @@ Bonjour, ici vous trouverez le cahier des charges reprenant une description comp
 ## 2. Financières
 
 ## 3. Technologiques
-</details>
+
