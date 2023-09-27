@@ -4,7 +4,7 @@ Notre projet a pour but de créer des stores reliés à différents types de cap
 
 Notre cliente est une mère de famille, ne voulant pas pâtir de ses problèmes de dos et de jambes, elle nous a demandé de lui faire une application pour soulager son quotidien.
 
-Le projet s'adressant en premier lieu à notre cliente, il n'en est pas pour autant limité à elle car notre dispositif peut aider petits et grands à travers les âges.
+Le projet s'adressant en premier lieu à notre cliente, il n'en est pas pour autant limité à elle car notre dispositif touche toute famille possédant des stores et désireuse de faire des économies ou avoir plus de confort.
 
 Réunions avec le client : 
  Réunion 1 :
