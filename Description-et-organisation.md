@@ -6,10 +6,10 @@ Notre cliente est une mère de famille, ne voulant pas pâtir de ses problèmes 
 
 Le projet s'adressant en premier lieu à notre cliente, il n'en est pas pour autant limité à elle car notre dispositif touche toute famille possédant des stores et désireuse de faire des économies ou avoir plus de confort.
 
-Réunions avec le client : 
+Réunions avec le client : <br>
  Réunion 1 :
-  Résumé : 
-  Questions préparées :
+  * Résumé : 
+  *   Questions préparées :
   
 
 
