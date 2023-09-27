@@ -6,7 +6,11 @@ Notre projet a pour but de créer des stores reliés à différents types de cap
 
 [Notre application]()
 
+[Notre Gestionnaires de sources](https://github.com/Hellisse/SmartShade)
 
+[Notre gestionnaire de tâches](https://github.com/users/Hellisse/projects/5)
+
+[Notre gestionnaire de temps](https://app.clockify.me/projects/65146dca5e4aef52eb3a3c8b/edit)
 
 
 
