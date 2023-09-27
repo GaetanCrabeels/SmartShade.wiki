@@ -10,6 +10,10 @@ Réunions avec le client :<br>
  Réunion 1 :
   * Résumé : 
   *   Questions préparées :
+                           * a
+                           * b
+                           * c
+                           * d
 
 <br>
   
