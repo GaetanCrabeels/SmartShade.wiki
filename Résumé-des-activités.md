@@ -41,10 +41,10 @@ Sprint 1 :
 * Qu'est-ce qui s'est bien passé
 * Qu'est-ce qui devrait ête changé ? Comment faire pour le changer ?
 * Que pensez-vous... : 
-1. des résultats obtenus ?
-2. de l'efficacité de l'équipe ? Des relations dans l'équipe ?
-3. de vos méthodes de tavail ? Des outils que vous utilisez ?
-4. de ce que vous pouriez faire pour améliorer votre productivité ?
+> 1. des résultats obtenus ?
+> 2. de l'efficacité de l'équipe ? Des relations dans l'équipe ?
+> 3. de vos méthodes de tavail ? Des outils que vous utilisez ?
+> 4. de ce que vous pouriez faire pour améliorer votre productivité ?
 </details>
 
 
