@@ -1,0 +1,37 @@
+Notre groupe est composé de 6 personnes à savoir : Mickael PARFONDRY,Henri HEUNEN, Morgan HOLSTERS, El-Ajmi MOSBAH, Gaëtan CRABEELS et enfin Oscar MISSON.
+
+Notre projet a pour but de créer des stores reliés à différents types de capteurs pour s'adapter aux besoins du client, ce projet a pour nom SmartShade.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
