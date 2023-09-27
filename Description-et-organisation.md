@@ -11,9 +11,9 @@ Réunions avec le client :<br>
   * Résumé : 
   *   Questions préparées : 
 1.  Vos principals objectifs ? *
-1.                            *
-1.                            *
-1.                            *
+1.         Vos principals objectifs ?                   *
+1.         Vos principals objectifs ?                   *
+1.              Vos principals objectifs ?              *
 
 <br>
   
