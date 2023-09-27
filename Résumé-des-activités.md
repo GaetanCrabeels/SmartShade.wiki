@@ -36,6 +36,7 @@ Sprint 1 :
 
 <details>
 <summary> D. Sprint Retrospective (+responsable) : </summary></br>
+
 * Comment le sprint s'est-il déroulé ?
 * Qu'est-ce qui s'est bien passé
 * Qu'est-ce qui devrait ête changé ? Comment faire pour le changer ?
