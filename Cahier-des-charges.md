@@ -9,7 +9,7 @@ Bonjour, ici vous trouverez le cahier des charges reprenant une description comp
 
 </br>
 <details>
-<summary># Contraites</summary>
+<summary><h1>Contraites</summary>
 
 ## 1. Techniques
 
