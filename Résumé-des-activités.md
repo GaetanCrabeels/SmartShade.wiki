@@ -7,7 +7,7 @@ Sprint 1 :
 
 * Liste des US choisies, total de point (ou heures)
 * Liste des aspects intéressant du déroulement, les points de désaccord, si vous avez utiliser le sprint planning poker, etc… </br>
-> (Note: Toute l'équipe participe pour décider ensemble ce qui sera réalisé, en estimant ensemble le temps nécessaire pour réaliser une tâche.)
+> (Note: Toute l'équipe participe pour décider ensemble ce qui sera réalisé, en estimant ensemble le temps nécessaire pour réaliser une tâche.) </br>
 > (Note: Les US susceptibles d'être intégrées au backlog doivent être bien préparées avant le sprint meeting. Attention à la Vélocité. ) 
 </details>
 
