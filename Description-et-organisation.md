@@ -2,6 +2,17 @@ Notre groupe est composé de 6 personnes à savoir : Mickael PARFONDRY,Henri HEU
 
 Notre projet a pour but de créer des stores reliés à différents types de capteurs pour s'adapter aux besoins du client, ce projet a pour nom SmartShade.
 
+Notre cliente est une mère de famille, ne voulant pas pâtir de ses problèmes de dos et de jambes, elle nous a demandé de lui faire une application pour soulager son quotidien.
+
+Le projet s'adressant en premier lieu à notre cliente, il n'en est pas pour autant limité à elle car notre dispositif peut aider petits et grands à travers les âges.
+
+Réunions avec le client : 
+ Réunion 1 :
+  Résumé : 
+  Questions préparées :
+  
+
+
 [Notre rubrique des activités](https://github.com/Hellisse/SmartShade/wiki/R%C3%A9sum%C3%A9-des-activit%C3%A9s)
 
 [Notre application]()
