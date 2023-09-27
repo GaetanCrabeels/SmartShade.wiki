@@ -10,10 +10,10 @@ Réunions avec le client :<br>
  Réunion 1 :
   * Résumé : 
   *   Questions préparées : 
-1.                            * a
-1.                            * b
-1.                            * c
-1.                            * d
+1. Vos principals objectifs ?*
+1.                            *
+1.                            *
+1.                            *
 
 <br>
   
