@@ -9,11 +9,11 @@ Le projet s'adressant en premier lieu à notre cliente, il n'en est pas pour aut
 Réunions avec le client :<br>
  Réunion 1 :
   * Résumé : 
-  *   Questions préparées :
-                           * a
-                           * b
-                           * c
-                           * d
+  *   Questions préparées : 
+1.                            * a
+1.                            * b
+1.                            * c
+1.                            * d
 
 <br>
   
