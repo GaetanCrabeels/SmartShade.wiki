@@ -2,7 +2,7 @@ Notre groupe est composé de 6 personnes à savoir : Mickael PARFONDRY,Henri HEU
 
 Notre projet a pour but de créer des stores reliés à différents types de capteurs pour s'adapter aux besoins du client, ce projet a pour nom SmartShade.
 
-(Notre rubrique des activités) [https://github.com/Hellisse/SmartShade/wiki/R%C3%A9sum%C3%A9-des-activit%C3%A9s]
+[Notre rubrique des activités](https://github.com/Hellisse/SmartShade/wiki/R%C3%A9sum%C3%A9-des-activit%C3%A9s)
 
 
 
