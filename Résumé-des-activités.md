@@ -5,10 +5,10 @@ Sprint 1 :
 <details>
 <summary> A. Sprint Planning Meeting (+responsable) : </summary></br>
 
-# liste des US choisies, total de point (ou heures)
-# lister les aspects intéressant du déroulement, les points de désaccord, si vous avez utiliser le sprint planning poker, etc… </br>
-# (Note: Toute l'équipe participe pour décider ensemble ce qui sera réalisé, en estimant ensemble le temps nécessaire pour réaliser une tâche.)
-# (Note: Les US susceptibles d'être intégrées au backlog doivent être bien préparées avant le sprint meeting. Attention à la Vélocité. ) 
+##  liste des US choisies, total de point (ou heures)
+##  lister les aspects intéressant du déroulement, les points de désaccord, si vous avez utiliser le sprint planning poker, etc… </br>
+##  (Note: Toute l'équipe participe pour décider ensemble ce qui sera réalisé, en estimant ensemble le temps nécessaire pour réaliser une tâche.)
+##  (Note: Les US susceptibles d'être intégrées au backlog doivent être bien préparées avant le sprint meeting. Attention à la Vélocité. ) 
 </details>
 
 
