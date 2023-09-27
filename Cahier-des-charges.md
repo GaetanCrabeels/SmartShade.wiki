@@ -9,8 +9,8 @@ Bonjour, ici vous trouverez le cahier des charges reprenant une description comp
 
 # Contraites
 
-## Technique
+## 1. Technique
 
-## Financières
+## 2. Financières
 
-## Technologique
+## 3. Technologique
