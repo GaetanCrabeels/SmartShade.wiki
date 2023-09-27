@@ -4,7 +4,7 @@ Notre projet a pour but de créer des stores reliés à différents types de cap
 
 [Notre rubrique des activités](https://github.com/Hellisse/SmartShade/wiki/R%C3%A9sum%C3%A9-des-activit%C3%A9s)
 
-[Notre application]
+[Notre application]()
 
 
 
