@@ -11,9 +11,9 @@ Réunions avec le client :<br>
   * Résumé : 
   *   Questions préparées : 
 1. Vos principals objectifs ?
-2. Vos conditions ? 
-3. Votre budget ?
-4. Vos attentes pour l'entretien ?
+1. Vos conditions ? 
+1. Votre budget ?
+1. Vos attentes pour l'entretien ?
 
 <br>
   
