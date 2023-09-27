@@ -10,9 +10,9 @@ Bonjour, ici vous trouverez le cahier des charges reprenant une description comp
 
 <details><summary># Contraites</summary>
 
-* ## 1. Techniques
+## 1. Techniques
 
-* ## 2. Financières
+## 2. Financières
 
-* ## 3. Technologiques
+## 3. Technologiques
 </details>
