@@ -7,7 +7,6 @@ Bonjour, ici vous trouverez le cahier des charges reprenant une description comp
 
 # Objectifs et valeurs ajoutées
 
-</br>
 <details>
 <summary><h1>Contraites</summary>
 
