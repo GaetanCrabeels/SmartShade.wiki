@@ -6,7 +6,7 @@ Notre projet a pour but de créer des stores reliés à différents types de cap
 
 [Notre application]()
 
-[Notre Gestionnaires de sources](https://github.com/Hellisse/SmartShade)
+[Notre gestionnaires de sources](https://github.com/Hellisse/SmartShade)
 
 [Notre gestionnaire de tâches](https://github.com/users/Hellisse/projects/5)
 
