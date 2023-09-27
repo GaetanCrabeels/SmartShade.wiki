@@ -17,31 +17,31 @@ Sprint 1 :
 
 <details>
 <summary> B. Daily Scrum Meeting (+responsable) : </summary>
-***Comment avez-vous communiqué entre vous durant le sprint ? Quand ? Qui ? Avec quels outils ? Pour le daily Scrum et en dehors ?
-*** Avez-vous eu l'occasion d'oganiser parfois des Daily Scrum Mettings ? Alternatives ? Quand vous rencontrez-vous ?
-(Note: essayer de garder un daily scrum court, que chacun présente brièvement ce qu'il a fait hier, ce qu'il fait aujourd'hui et sur quoi il aurait beoin d'aide.)
+* Comment avez-vous communiqué entre vous durant le sprint ? Quand ? Qui ? Avec quels outils ? Pour le daily Scrum et en dehors ?
+* Avez-vous eu l'occasion d'oganiser parfois des Daily Scrum Mettings ? Alternatives ? Quand vous rencontrez-vous ?
+> (Note: essayer de garder un daily scrum court, que chacun présente brièvement ce qu'il a fait hier, ce qu'il fait aujourd'hui et sur quoi il aurait beoin d'aide.)
 </details>
 
 
 <details>
 <summary> C. Sprint Review (+responsable) : </summary>
-*** Comment s'est passé la démo ? Quels sont les commentaires et l'avis du client ?
-*** Quel est l'impact sur la suite du projet ? 
-(Note: essayer de rendre la démo agréable à regarder, réexpliquer le conrexte, monter que ça marche et que c'est utile, avec des scénarios qui ont du sens)
-(L'objectif est de montrer le résultat obtenu, pas l'analyse ou les maquettes !)
+* Comment s'est passé la démo ? Quels sont les commentaires et l'avis du client ?
+* Quel est l'impact sur la suite du projet ? 
+> (Note: essayer de rendre la démo agréable à regarder, réexpliquer le conrexte, monter que ça marche et que c'est utile, avec des scénarios qui ont du sens)
+> (L'objectif est de montrer le résultat obtenu, pas l'analyse ou les maquettes !)
 
 </details>
 
 <details>
 <summary> D. Sprint Retrospective (+responsable) : </summary>
-*** Comment le sprint s'est-il déroulé ?
-*** Qu'est-ce qui s'est bien passé
-*** Qu'est-ce qui devrait ête changé ? Comment faire pour le changer ?
-*** Que pensez-vous…
-***** des résultats obtenus ?
-*****  de l'efficacité de l'équipe ? Des relations dans l'équipe ?
-***** de vos méthodes de tavail ? Des outils que vous utilisez ?
-***** de ce que vous pouriez faire pour améliorer votre productivité ?
+* Comment le sprint s'est-il déroulé ?
+* Qu'est-ce qui s'est bien passé
+* Qu'est-ce qui devrait ête changé ? Comment faire pour le changer ?
+* Que pensez-vous... : 
+1. des résultats obtenus ?
+2. de l'efficacité de l'équipe ? Des relations dans l'équipe ?
+3. de vos méthodes de tavail ? Des outils que vous utilisez ?
+4. de ce que vous pouriez faire pour améliorer votre productivité ?
 </details>
 
 
