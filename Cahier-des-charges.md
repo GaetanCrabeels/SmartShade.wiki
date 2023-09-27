@@ -8,9 +8,9 @@ Bonjour, ici vous trouverez le cahier des charges reprenant une description comp
 # Objectifs et valeurs ajoutées
 
 # Contraites 
- > ## 1. Techniques
+*  > ## Techniques
 
- > ## 2. Financières
+*  > ## Financières
 
- > ## 3. Technologiques
+*  > ## Technologiques
 
