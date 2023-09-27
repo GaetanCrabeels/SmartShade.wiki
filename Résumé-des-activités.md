@@ -16,7 +16,8 @@ Sprint 1 :
 
 
 <details>
-<summary> B. Daily Scrum Meeting (+responsable) : </summary></br>
+<summary> B. Daily Scrum Meeting (+responsable) : </summary></br> 
+
 * Comment avez-vous communiqué entre vous durant le sprint ? Quand ? Qui ? Avec quels outils ? Pour le daily Scrum et en dehors ?
 * Avez-vous eu l'occasion d'oganiser parfois des Daily Scrum Mettings ? Alternatives ? Quand vous rencontrez-vous ?
 > (Note: essayer de garder un daily scrum court, que chacun présente brièvement ce qu'il a fait hier, ce qu'il fait aujourd'hui et sur quoi il aurait beoin d'aide.)
@@ -25,6 +26,7 @@ Sprint 1 :
 
 <details>
 <summary> C. Sprint Review (+responsable) : </summary></br>
+
 * Comment s'est passé la démo ? Quels sont les commentaires et l'avis du client ?
 * Quel est l'impact sur la suite du projet ? 
 > (Note: essayer de rendre la démo agréable à regarder, réexpliquer le conrexte, monter que ça marche et que c'est utile, avec des scénarios qui ont du sens)
