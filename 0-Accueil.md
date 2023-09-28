@@ -7,7 +7,7 @@ Nom | Pseudo Github | US décrite | US implémentée
 Mickael PARFONDRY | Parfondry |?| 
 Henri HEUNEN |?|?|? 
 Morgan HOLSTERS|MorganHolsters|?| ?
-El-Ajmi MOSBAH | ? | ?| ?
+El-Ajmi MOSBAH | Mosbah-El-Ajmi | ?| ?
 Gaëtan CRABEELS | Hellisse | ? | ?
 Oscar MISSON | ? | ?| ? 
 
