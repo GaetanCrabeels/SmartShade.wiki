@@ -1,7 +1,5 @@
 ## Description du client
 
-Bien sûr, voici une description du client pour votre projet informatique SmartShade :
-
 **Nom du Client :** Madame Dupont
 
 **Profil du Client :** Madame Dupont est une mère de famille dans la quarantaine, active et dynamique, mais elle souffre de problèmes de dos depuis quelques années. Ces problèmes de dos ont été diagnostiqués par son médecin comme résultant en grande partie de sa position assise prolongée, que ce soit au travail devant un ordinateur ou à la maison lorsqu'elle prend soin de sa famille. Elle est très attachée à la santé de sa colonne vertébrale et souhaite prendre des mesures pour améliorer son bien-être général.
