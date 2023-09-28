@@ -2,12 +2,11 @@
 
 0. [Accueil](https://github.com/Hellisse/SmartShade/wiki/0-Accueil)
    - [Membres du groupe](https://github.com/Hellisse/SmartShade/wiki/0-Accueil#a-membres-du-groupe)
-   - [Nom du projet]
    - [Idée du projet]
    - [Lien application]
-   - [Lien gestionnaire de sources]
-   - [Lien gestionnaire de tâches]
-   - [Lien gestionnaire de temps]
+   - [Lien gestionnaire de sources](https://github.com/Hellisse/SmartShade)
+   - [Lien gestionnaire de tâches](https://github.com/users/Hellisse/projects/5)
+   - [Lien gestionnaire de temps](https://app.clockify.me/reports/summary)
 1. [Client](https://github.com/Hellisse/SmartShade/wiki/1-Client)
    - [Description client](https://github.com/Hellisse/SmartShade/wiki/1-Client#description-du-client)
    - [Description utilisateurs cibles]
