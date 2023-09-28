@@ -23,7 +23,8 @@ Le traitement de signaux est un élément essentiel pour convertir les émises p
 Lorsque nous collectons des données à partir de capteurs, elles sont généralement sous forme de valeurs brutes qui nécessitent une conversion pour être comprises et interprétées correctement. Voici quelques exemples de conversion pour nos capteurs spécifiques :
 
 1. Capteur de Température et Humidité (ex. : DHT11) : Le capteur DHT11 fournit des données brutes sous forme de valeurs numériques. Nous devrons utiliser les fonctions appropriées pour convertir ces valeurs en degrés Celsius pour la température et en pourcentage d'humidité relative.
-2. Capteur de Luminosité (ex. : LDR) : Les capteurs LDR fournissent des valeurs analogiques qui doivent être converties en unités de mesure telles que les lux pour quantifier la luminosité ambiante.
+2. Capteur de Luminosité (ex. : LDR) : Le capteur LDR fournit des valeurs analogiques qui doivent être converties en unités de mesure telles que les lux pour quantifier la luminosité ambiante.
+3. Capteur de proximité : Le capteur de proximité sera soit un capteur à ultrasons soit un capteur infrarouge, les données récupérées devront être traitées afin d'indiquer si le volet est ouvert ou fermé.
 
 * Filtrage des données : 
 Le filtrage des données est essentiel pour éliminer le bruit et les fluctuations indésirables des données brutes.
