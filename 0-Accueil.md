@@ -1,3 +1,5 @@
+# SmartShade : Where Intelligence Meets Shades
+
 ## A. Membres du groupe 
 
 Nom | Pseudo Github | US décrite | US implémentée 
