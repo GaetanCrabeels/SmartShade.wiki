@@ -1,4 +1,5 @@
-# SmartShade : Where Intelligence Meets Shades
+# SmartShade : Where Intelligence Meets Shades : 
+SmartShade est un projet novateur visant à créer un système de stores intelligents et automatisés qui améliorent le confort, la convivialité et l'efficacité énergétique dans les habitations. L'idée principale derrière SmartShade est de permettre aux utilisateurs de contrôler à distance l'ouverture et la fermeture de leurs stores via une application mobile conviviale. Ce système réagit également de manière proactive à des paramètres tels que la luminosité extérieure, la température et la qualité de l'air, en ajustant automatiquement les stores pour optimiser l'environnement intérieur.
 
 ## A. Membres du groupe 
 
