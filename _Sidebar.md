@@ -8,7 +8,7 @@
    - [Lien gestionnaire de sources]
    - [Lien gestionnaire de tâches]
    - [Lien gestionnaire de temps]
-1. [Client]
+1. [Client](https://github.com/Hellisse/SmartShade/wiki/1-Client)
    - [Description client](https://github.com/Hellisse/SmartShade/wiki/1-Client#description-du-client)
    - [Description utilisateurs cibles]
    - [Réunions]
