@@ -6,9 +6,10 @@
    - [Lien utiles](https://github.com/Hellisse/SmartShade/wiki/0-Accueil#liens-utiles)
 1. [Client](https://github.com/Hellisse/SmartShade/wiki/1-Client)
    - [Description client](https://github.com/Hellisse/SmartShade/wiki/1-Client#description-du-client)
-   - [Description utilisateurs cibles]
-   - [Réunions]
-   - [Contraintes]
+   - [Description utilisateurs cibles](https://github.com/Hellisse/SmartShade/wiki/1-Client#utilisateurs-cibles-de-smartshade)
+   - [Avantages utilisateurs](https://github.com/Hellisse/SmartShade/wiki/1-Client#avantages-pour-les-utilisateurs)
+   - [Réunions](https://github.com/Hellisse/SmartShade/wiki/1-Client#r%C3%A9unions-avec-le-client)
+
 2. [Projet](https://github.com/Hellisse/SmartShade/wiki/2-Projet)
    - [Description]
    - [Maquettes]
