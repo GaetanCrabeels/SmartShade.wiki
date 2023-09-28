@@ -31,3 +31,14 @@ Le filtrage des données est essentiel pour éliminer le bruit et les fluctuatio
 * Analyse des données
 
 
+### Electronique 
+
+### Développement mobile
+
+### Sécurité
+
+### Gestion de données
+
+
+
+
