@@ -1,6 +1,6 @@
 ## Utilisateurs
 
-Utilisateur : L'utilisateur a le droit d'accéder à l'application mobile et de se connecter à son compte pour contrôler les volets de sa maison à distance. Il a le droit de contrôler l'ouverture, la fermeture et la position des volets à distance à l'aide de l'application, en fonction de ses besoins et préférences.
+Utilisateur : L'utilisateur a le droit d'accéder à l'application mobile et de se connecter à son compte pour contrôler les stores de sa maison à distance. Il a le droit de contrôler l'ouverture, la fermeture et la position des stores à distance à l'aide de l'application, en fonction de ses besoins et préférences.
 
 ## User Stories
 
