@@ -1,6 +1,6 @@
 ## Description du client
 
-**Nom du Client :** Madame Dupont
+**Nom du Client :** Veronique Dupont
 
 **Profil du Client :** Madame Dupont est une mère de famille dans la Cinquintaine, active et dynamique, mais elle souffre de problèmes de dos depuis quelques années, en plus de ceci elle est petite et à desfois du mal a atteindre les stores. Ces problèmes de dos ont été diagnostiqués par son médecin comme résultant d'un cancert. Elle est très attachée à la santé de sa colonne vertébrale et souhaite prendre des mesures pour améliorer son bien-être général.
 
