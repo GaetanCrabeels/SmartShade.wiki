@@ -1,0 +1,1 @@
+## A. Quelles bonnes pratiques avez-vous décidé ensemble d'utiliser pour travailler ?
