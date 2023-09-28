@@ -21,7 +21,7 @@
 3. [Backlog]
    - [Utilisateurs]
    - [User Stories]
-4. [Intégration]
+4. [Intégration](https://github.com/Hellisse/SmartShade/wiki/4-Int%C3%A9gration)
    - [Explications]
 5. [Sprints]
 6. [Technologies]
