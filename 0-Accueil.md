@@ -6,7 +6,7 @@ Mickael PARFONDRY | Parfondry |?|
 Henri HEUNEN |?|?|? 
 Morgan HOLSTERS|?|?| ?
 El-Ajmi MOSBAH | ? | ?| ?
-Gaëtan CRABEELS | ? | ? | ?
+Gaëtan CRABEELS | Hellisse | ? | ?
 Oscar MISSON | ? | ?| ? 
 
 ----
