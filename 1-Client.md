@@ -2,7 +2,7 @@
 
 **Nom du Client :** Madame Dupont
 
-**Profil du Client :** Madame Dupont est une mère de famille dans la quarantaine, active et dynamique, mais elle souffre de problèmes de dos depuis quelques années. Ces problèmes de dos ont été diagnostiqués par son médecin comme résultant en grande partie de sa position assise prolongée, que ce soit au travail devant un ordinateur ou à la maison lorsqu'elle prend soin de sa famille. Elle est très attachée à la santé de sa colonne vertébrale et souhaite prendre des mesures pour améliorer son bien-être général.
+**Profil du Client :** Madame Dupont est une mère de famille dans la Cinquintaine, active et dynamique, mais elle souffre de problèmes de dos depuis quelques années, en plus de ceci elle est petite et à desfois du mal a atteindre les stores. Ces problèmes de dos ont été diagnostiqués par son médecin comme résultant d'un cancert. Elle est très attachée à la santé de sa colonne vertébrale et souhaite prendre des mesures pour améliorer son bien-être général.
 
 **Contraintes du Client :**
 1. **Confort et Bien-Être :** Madame Dupont cherche des solutions pour soulager son mal de dos et améliorer son confort au quotidien. Elle recherche un moyen de contrôler la lumière entrante dans sa maison tout en évitant de se pencher ou de se déplacer fréquemment.
