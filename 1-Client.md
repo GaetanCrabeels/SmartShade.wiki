@@ -4,7 +4,7 @@
 
 **Profil du Client :** Madame Dupont est une mère de famille dans la quarantaine, active et dynamique, mais elle souffre de problèmes de dos depuis quelques années. Ces problèmes de dos ont été diagnostiqués par son médecin comme résultant en grande partie de sa position assise prolongée, que ce soit au travail devant un ordinateur ou à la maison lorsqu'elle prend soin de sa famille. Elle est très attachée à la santé de sa colonne vertébrale et souhaite prendre des mesures pour améliorer son bien-être général.
 
-**Besoins et Objectifs :**
+**Contraintes du Client :**
 1. **Confort et Bien-Être :** Madame Dupont cherche des solutions pour soulager son mal de dos et améliorer son confort au quotidien. Elle recherche un moyen de contrôler la lumière entrante dans sa maison tout en évitant de se pencher ou de se déplacer fréquemment.
 
 2. **Simplicité d'utilisation :** Étant une mère occupée, Madame Dupont recherche un système intuitif et facile à utiliser. Elle n'a pas le temps de se familiariser avec des technologies complexes.
@@ -21,8 +21,7 @@ Madame Dupont s'attend à ce que le projet SmartShade propose une solution de st
 L'objectif principal de ce projet est d'améliorer la qualité de vie de Madame Dupont en lui offrant un contrôle facile et efficace sur l'éclairage naturel de sa maison, tout en répondant à ses besoins de santé particuliers.
 
 
-
-**Utilisateurs Cibles de SmartShade :**
+## Utilisateurs Cibles de SmartShade : 
 
 Le projet SmartShade vise à répondre aux besoins de divers utilisateurs, mais il se concentre principalement sur trois groupes d'utilisateurs cibles :
 
@@ -32,7 +31,7 @@ Le projet SmartShade vise à répondre aux besoins de divers utilisateurs, mais 
 
 3. **Les Économiseurs d'Énergie :** Les personnes soucieuses de l'efficacité énergétique trouvent dans SmartShade une solution pour réduire leur consommation d'énergie. En ajustant automatiquement les stores en fonction de la lumière extérieure, du moment de la journée et des préférences individuelles, SmartShade contribue à réduire les coûts énergétiques et l'empreinte carbone.
 
-**Avantages pour les Utilisateurs :**
+## Avantages pour les Utilisateurs : 
 
 Les utilisateurs de SmartShade peuvent bénéficier de plusieurs avantages significatifs :
 
