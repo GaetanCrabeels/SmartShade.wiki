@@ -13,7 +13,7 @@ Oscar MISSON | ? | ?| ?
 
 ----
 
-##Liens utiles 
+## Liens utiles 
 
 [Notre rubrique des activités](https://github.com/Hellisse/SmartShade/wiki/R%C3%A9sum%C3%A9-des-activit%C3%A9s)
 
