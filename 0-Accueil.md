@@ -2,7 +2,7 @@
 
 Nom | Pseudo Github | US décrite | US implémentée 
 --- | ------------- | ---------- | -------------- 
-Mickael PARFONDRY |?|?| 
+Mickael PARFONDRY | Parfondry |?| 
 Henri HEUNEN |?|?|? 
 Morgan HOLSTERS|?|?| ?
 El-Ajmi MOSBAH | ? | ?| ?
