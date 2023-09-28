@@ -19,8 +19,8 @@
    - [Valeur ajoutée]
    - [Contraintes]
 3. [Backlog](https://github.com/Hellisse/SmartShade/wiki/3-Backlog)
-   - [Utilisateurs]
-   - [User Stories]
+   - [Utilisateurs](https://github.com/Hellisse/SmartShade/wiki/3-Backlog#utilisateurs)
+   - [User Stories](https://github.com/Hellisse/SmartShade/wiki/3-Backlog#user-stories)
 4. [Intégration](https://github.com/Hellisse/SmartShade/wiki/4-Int%C3%A9gration)
    - [Explications]
 5. [Sprints]
