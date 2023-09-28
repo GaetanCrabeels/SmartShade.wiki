@@ -27,8 +27,7 @@ Réunions avec le client :<br>
 
 [Backlog](https://github.com/users/Hellisse/projects/5)
 
-[Notre gestionnaire de temps](https://app.clockify.me/projects/65146dca5e4aef52eb3a3c8b/edit)
-
+[Notre gestionnaire de temps](https://app.clockify.me/shared/651533faae8eaa33dbe85198)
 
 
 
