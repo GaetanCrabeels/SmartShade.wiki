@@ -1,7 +1,7 @@
 # Table des Matières
 
 0. [Accueil]
-   - [Membres du groupe](https://github.com/Hellisse/SmartShade/wiki/0-Infos-de-base-et-Liens#a-membres-du-groupe)
+   - [Membres du groupe](https://github.com/Hellisse/SmartShade/wiki/0-Accueil)
    - [Nom du projet]
    - [Idée du projet]
    - [Lien application]
