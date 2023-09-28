@@ -13,7 +13,7 @@
    - [Description utilisateurs cibles]
    - [Réunions]
    - [Contraintes]
-2. [Projet] (https://github.com/Hellisse/SmartShade/wiki/2-Projet)
+2. [Projet](https://github.com/Hellisse/SmartShade/wiki/2-Projet)
    - [Description]
    - [Maquettes]
    - [Valeur ajoutée]
