@@ -19,3 +19,29 @@
 Madame Dupont s'attend à ce que le projet SmartShade propose une solution de stores intelligents qui répondent à ses besoins spécifiques en matière de confort, de santé et de contrôle de la lumière. Elle souhaite que le système soit convivial, fiable et qu'il lui permette de gérer ses stores de manière efficace et intuitive. Elle espère également que le projet contribuera à améliorer son bien-être général en réduisant la tension sur son dos.
 
 L'objectif principal de ce projet est d'améliorer la qualité de vie de Madame Dupont en lui offrant un contrôle facile et efficace sur l'éclairage naturel de sa maison, tout en répondant à ses besoins de santé particuliers.
+
+
+
+**Utilisateurs Cibles de SmartShade :**
+
+Le projet SmartShade vise à répondre aux besoins de divers utilisateurs, mais il se concentre principalement sur trois groupes d'utilisateurs cibles :
+
+1. **Les Personnes Souffrant de Problèmes de Dos :** Ce groupe comprend des individus comme Madame Dupont, des personnes de tout âge et de tout horizon qui souffrent de problèmes de dos, qu'ils soient temporaires ou chroniques. Pour eux, SmartShade offre la possibilité de réduire la tension sur le dos en ajustant la lumière naturelle dans leur environnement, améliorant ainsi leur confort et leur bien-être général.
+
+2. **Les Parents Actifs :** Les parents occupés, comme Madame Dupont, cherchent souvent des moyens de simplifier leur vie quotidienne. SmartShade leur permet de gérer l'éclairage naturel dans leur maison d'une manière pratique et sans effort. Cela peut être particulièrement utile pour créer un environnement de sommeil apaisant pour les enfants ou pour réguler la luminosité pendant les activités familiales.
+
+3. **Les Économiseurs d'Énergie :** Les personnes soucieuses de l'efficacité énergétique trouvent dans SmartShade une solution pour réduire leur consommation d'énergie. En ajustant automatiquement les stores en fonction de la lumière extérieure, du moment de la journée et des préférences individuelles, SmartShade contribue à réduire les coûts énergétiques et l'empreinte carbone.
+
+**Avantages pour les Utilisateurs :**
+
+Les utilisateurs de SmartShade peuvent bénéficier de plusieurs avantages significatifs :
+
+- **Confort Personnalisé :** SmartShade offre un contrôle précis sur l'éclairage naturel, permettant aux utilisateurs de créer un environnement à leur convenance, que ce soit pour travailler, se détendre, ou se reposer.
+
+- **Santé Améliorée :** Pour ceux souffrant de problèmes de dos, SmartShade peut réduire les facteurs de stress en optimisant la lumière, contribuant ainsi à une meilleure santé de la colonne vertébrale.
+
+- **Simplicité d'Utilisation :** Le système est conçu pour être intuitif, permettant aux utilisateurs de tous niveaux de compétence technologique de l'utiliser facilement.
+
+- **Économie d'Énergie :** SmartShade aide à réduire la consommation d'énergie, ce qui peut se traduire par des économies financières à long terme tout en contribuant à la protection de l'environnement.
+
+En résumé, SmartShade vise à améliorer la qualité de vie de ses utilisateurs en leur offrant un contrôle intelligent et personnalisé de la lumière naturelle dans leur environnement. Qu'il s'agisse de soulager les douleurs dorsales, de simplifier la vie quotidienne ou de réduire la consommation d'énergie, ce projet a pour objectif de répondre aux besoins variés de ses utilisateurs cibles tout en favorisant leur bien-être général.
