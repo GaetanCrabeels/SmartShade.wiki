@@ -44,8 +44,6 @@ Enfin, l'interface utilisateur centrale de SmartShade est l'application mobile, 
 
 L'électronique joue un rôle vital dans l'amélioration du confort, de la commodité et de l'efficacité énergétique à l'intérieur des habitations équipées de SmartShade. Ce système intelligent et automatisé transforme l'environnement de vie en un espace réactif et personnalisable, offrant ainsi une expérience utilisateur enrichie.
 ### Développement mobile
-
-### Sécurité
 L'application mobile associée à SmartShade est le point central de contrôle et d'interaction pour les utilisateurs de ce système de stores intelligents. Elle offre une interface conviviale qui permet aux utilisateurs de personnaliser leur environnement de vie en fonction de leurs besoins et préférences individuels.
 
 Grâce à cette application intuitive, les utilisateurs peuvent prendre le contrôle total de leurs stores intelligents. Ils ont la possibilité de régler manuellement l'ouverture et la fermeture des stores à distance, offrant ainsi un moyen pratique de personnaliser la luminosité et l'intimité de leur espace. Cette fonctionnalité est particulièrement utile pour les utilisateurs souhaitant adapter instantanément l'ambiance lumineuse de leur domicile en fonction des activités et des préférences.
@@ -55,6 +53,23 @@ L'application mobile de SmartShade va au-delà du simple contrôle manuel. Elle 
 Un autre aspect essentiel de l'application est la surveillance des données des capteurs intégrés aux stores intelligents. Les utilisateurs peuvent accéder aux informations sur la luminosité extérieure, la température, voire la qualité de l'air, leur permettant de prendre des décisions éclairées sur la gestion de leur environnement intérieur. Savoir si les stores sont ouverts ou fermés à tout moment est également une fonctionnalité intégrée pour garder un contrôle total.
 
 En résumé, l'application mobile de SmartShade apporte une expérience utilisateur optimale en offrant un contrôle facile et complet sur les stores intelligents. Elle combine la commodité du contrôle à distance, la personnalisation des horaires et la surveillance en temps réel des données environnementales pour créer un environnement de vie intelligent et confortable. Cette application permet aux utilisateurs de tirer pleinement parti des capacités de leur système de stores intelligents SmartShade pour améliorer leur qualité de vie.
+
+### Sécurité
+La sécurité occupe une place centrale dans la conception du système SmartShade, visant à garantir la protection des utilisateurs, de leurs données et de leur environnement. Plusieurs aspects de sécurité ont été pris en compte pour assurer un fonctionnement fiable et sûr du système.
+
+Sécurité du Moteur : Les moteurs des stores intelligents sont équipés de mécanismes de sécurité pour éviter tout accident. Ces mécanismes peuvent inclure la détection d'obstacles pour empêcher les stores de se refermer sur des objets ou des personnes, ainsi que des capteurs de surcharge pour prévenir les dommages au moteur en cas d'obstruction.
+
+Sécurité des Données : Les données collectées par le système, notamment les informations sur l'environnement intérieur et les préférences des utilisateurs, sont traitées de manière sécurisée. Les protocoles de chiffrement sont souvent utilisés pour garantir la confidentialité des données transmises entre les stores intelligents, l'application mobile et tout autre dispositif de contrôle.
+
+Authentification et Autorisation : Pour éviter tout accès non autorisé au système, des mécanismes d'authentification et d'autorisation sont mis en place. Les utilisateurs doivent s'identifier de manière sécurisée pour accéder à l'application mobile et aux contrôles du système SmartShade.
+
+Sécurité de l'Application Mobile : L'application mobile elle-même est conçue avec des pratiques de sécurité solides. Les mises à jour régulières, les correctifs de sécurité et la protection contre les vulnérabilités sont intégrés pour garantir que les utilisateurs bénéficient d'une expérience sécurisée.
+
+Sécurité Physique : Les stores intelligents sont fabriqués avec des matériaux résistants et durables pour éviter tout risque de défaillance matérielle. Les câbles électriques et les composants sont conçus pour répondre aux normes de sécurité électrique applicables.
+
+Redondance et Récupération : En cas de panne ou de dysfonctionnement, le système SmartShade peut être conçu pour inclure des mécanismes de redondance et de récupération. Cela garantit que le système reste opérationnel ou peut être rétabli rapidement en cas d'incident.
+
+Protection contre les Intrusions : Les systèmes de communication sans fil utilisés pour contrôler les stores intelligents sont protégés contre les intrusions et les attaques malveillantes. Les protocoles de sécurité sans fil tels que le WPA (Wi-Fi Protected Access) peuvent être mis en œuvre pour renforcer la sécurité.
 
 ### Gestion de données
 
