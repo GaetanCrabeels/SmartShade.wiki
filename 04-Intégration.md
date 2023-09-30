@@ -1,6 +1,6 @@
 ## Intégration
 
-Dans le cadre de ce projet nous allons travailler avec un [Arduino](https://www.arduino.cc/) qui traite des données récupérées via des modules de capteurs externes.
+Dans le cadre de ce projet nous allons travailler avec un [Arduino](https://www.arduino.cc/) qui traite des données récupérées via des modules de capteurs externes afin qu'on puisse personnaliser le comportement de nos stores intelligents.
 
 
 
