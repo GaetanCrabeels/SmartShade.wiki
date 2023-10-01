@@ -7,7 +7,7 @@ Dans le cadre de ce projet nous allons travailler avec un [Arduino](https://www.
 
 ### Traitement de signaux 
 
-Le traitement de signaux est un élément essentiel pour convertir les émises par nos capteurs. Avec ces données nous allons réaliser les 
+Le traitement des signaux est essentiel pour convertir les signaux émis par nos capteurs.. Avec ces données nous allons réaliser les étapes suivantes : 
 
 * Conversion des données brutes : 
 Lorsque nous collectons des données à partir de capteurs, elles sont généralement sous forme de valeurs brutes qui nécessitent une conversion pour être comprises et interprétées correctement. Voici quelques exemples de conversion pour nos capteurs spécifiques :
