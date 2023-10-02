@@ -13,9 +13,9 @@ Utilisateur : L'utilisateur a le droit d'accéder à l'application mobile et de 
 * ### US-7 Je souhaite savoir la température extérieure et intérieure afin de savoir si je dois fermer mes volets pour garder de la chaleur 5/5
 * ### US-8 Je souhaite que mes volets se ferment automatiquement lorsque la qualité de l'air extérieur est mauvaise, pour maintenir une bonne qualité de l'air intérieur 4/5
 * ### US-9 Je souhaite qu'il y ait une sécurité au niveau du moteur afin d'éviter de casser le moteur si je m'appuie dessus 5/5
-* ### US-10 Je souhaite sécuriser l'association aux volets afin de limiter l'accès aux volets 5/5
-* ### US-11
-* ### US-12
+* ### US-10 En tant qu'utilisateur je souhaite avoir une association sécurisée aux volets afin de limiter l'accès aux volets 5/5
+* ### US-11 En tant qu'administrateur je souhaite pouvoir accéder à l'ordinateur contrôlant les volets afin de régler les problèmes et faire la maintenance
+* ### US-12 En tant qu'utilisateur je souhaite connaitre le taux de luminosité moyen de ma fenêtre afin de de pouvoir régler l'ouverture/fermeture automatique des volets
 * ### US-13
 * ### US-14
 * ### US-15
