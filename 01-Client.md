@@ -54,11 +54,13 @@ Réunions avec le client :<br>
   * Résumé : 
   *   Questions préparées : 
 1. Vos principals objectifs ?
+Notre cliente tient énormément à l'ergonomie du produit, dans ses tâches du quotidien, dû à son handicap.
+Elle met également un point important dans son confort de vie en règlant son application.
 1. Vos conditions ? 
-1. Votre budget ?
-1. Vos attentes pour l'entretien ?
-
-<br>
+Il faut que l'application soit le plus simple possible, accessible même pour des personnes peu à l'aise avec la technologie, que ça soit parlant, visuel.
+mais pour ceux plus à l'aise, avoir des fonctionnalités avancées et programmables.
+Notre cliente possède à chat, elle voudrait que des mesures de sécurité soit faites afin que celui-ci ne court aucun danger.
+(Easy mode, advanced mode)
 
 
 
