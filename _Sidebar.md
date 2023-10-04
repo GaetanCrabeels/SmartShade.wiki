@@ -11,15 +11,19 @@
    - [Réunions](https://github.com/Hellisse/SmartShade/wiki/01-Client#r%C3%A9unions-avec-le-client-)
 
 2. [Projet](https://github.com/Hellisse/SmartShade/wiki/02-Projet)
-   - [Description]
+   - [Description](https://github.com/Hellisse/SmartShade/wiki/02-Projet#description-et-objectifs-du-projet)
    - [Maquettes]
-   - [Valeur ajoutée]
-   - [Contraintes]
+   - [Valeur ajoutée](https://github.com/Hellisse/SmartShade/wiki/02-Projet#valeurs-ajout%C3%A9es-pour-le-client-)
+   - [Contraintes](https://github.com/Hellisse/SmartShade/wiki/02-Projet#liste-des-contraintes-de-smartshade-)
 3. [Backlog](https://github.com/Hellisse/SmartShade/wiki/03-Backlog)
    - [Utilisateurs](https://github.com/Hellisse/SmartShade/wiki/03-Backlog#utilisateurs)
    - [User Stories](https://github.com/Hellisse/SmartShade/wiki/03-Backlog#user-stories)
 4. [Intégration](https://github.com/Hellisse/SmartShade/wiki/04-Int%C3%A9gration)
-   - [Explications]
+   - [Traitement de signaux](https://github.com/Hellisse/SmartShade/wiki/04-Int%C3%A9gration#traitement-de-signaux)
+   - [Electronique](https://github.com/Hellisse/SmartShade/wiki/04-Int%C3%A9gration#electronique)
+   - [Développement mobile](https://github.com/Hellisse/SmartShade/wiki/04-Int%C3%A9gration#d%C3%A9veloppement-mobile)
+   - [Sécurité](https://github.com/Hellisse/SmartShade/wiki/04-Int%C3%A9gration#s%C3%A9curit%C3%A9)
+   - [Gestion de données](https://github.com/Hellisse/SmartShade/wiki/04-Int%C3%A9gration#gestion-de-donn%C3%A9es)
 5. [Sprints]
 6. [Technologies]
 7. [Méthodologie]
