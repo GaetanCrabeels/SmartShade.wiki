@@ -27,8 +27,8 @@ Il respectera le règlement lié au RGPD afin de garantir une utilisation conven
 
 * ### [US-8 En tant qu'utilisateur, je souhaite que mes volets se ferment automatiquement lorsque la qualité de l'air extérieur est mauvaise, pour maintenir une bonne qualité de l'air intérieur](https://github.com/Hellisse/SmartShade/issues/18)
 
-* ### [US-9 En tant qu'utilisateur, je souhaite qu'il y ait une sécurité au niveau du moteur afin d'éviter de casser le moteur si je m'appuie dessus](https://github.com/Hellisse/SmartShade/issues/18)
-* ### [US-10 En tant qu'utilisateur, je souhaite avoir une association sécurisée aux volets afin de limiter l'accès aux volets](https://github.com/Hellisse/SmartShade/issues/19)
-* ### [US-11 En tant qu'administrateur je souhaite pouvoir accéder à l'ordinateur contrôlant les volets afin de régler les problèmes et faire la maintenance](https://github.com/Hellisse/SmartShade/issues/20)
+* ### [US-9 En tant qu'utilisateur, je souhaite qu'il y ait une sécurité au niveau du moteur afin d'éviter de casser le moteur si je m'appuie dessus](https://github.com/Hellisse/SmartShade/issues/19)
+* ### [US-10 En tant qu'utilisateur, je souhaite avoir une association sécurisée aux volets afin de limiter l'accès aux volets](https://github.com/Hellisse/SmartShade/issues/20)
+* ### [US-11 En tant qu'administrateur je souhaite pouvoir accéder à l'ordinateur contrôlant les volets afin de régler les problèmes et faire la maintenance](https://github.com/Hellisse/SmartShade/issues/21)
 
-* ### [US-12 En tant qu'utilisateur je souhaite connaître le taux de luminosité moyen de ma fenêtre afin de pouvoir régler l'ouverture/fermeture automatique des volets](https://github.com/Hellisse/SmartShade/issues/21)
+* ### [US-12 En tant qu'utilisateur je souhaite connaître le taux de luminosité moyen de ma fenêtre afin de pouvoir régler l'ouverture/fermeture automatique des volets](https://github.com/Hellisse/SmartShade/issues/22)
