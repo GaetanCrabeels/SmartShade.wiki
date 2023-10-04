@@ -33,39 +33,39 @@ Il respectera le règlement lié au RGPD afin de garantir une utilisation conven
 
 * ### [US-12 En tant qu'utilisateur je souhaite connaître le taux de luminosité moyen de ma fenêtre afin de pouvoir régler l'ouverture/fermeture automatique des volets](https://github.com/Hellisse/SmartShade/issues/22)
 
-* ### [US-13 En tant qu'utilisateur, je souhaite pouvoir partager l'accès à la gestion des volets avec d'autres utilisateurs autorisés (ex : membres de ma famille, colocataires).]
+* ### [US-13 En tant qu'utilisateur, je souhaite pouvoir partager l'accès à la gestion des volets avec d'autres utilisateurs autorisés (ex : membres de ma famille, colocataires).]()
 
-* ### [US-14 En tant qu'utilisateur, je souhaite recevoir des notifications sur mon smartphone lorsque mes volets rencontrent un problème de fonctionnement.]
+* ### [US-14 En tant qu'utilisateur, je souhaite recevoir des notifications sur mon smartphone lorsque mes volets rencontrent un problème de fonctionnement.]()
 
-* ### [US-15 En tant qu'utilisateur, je souhaite avoir la possibilité de créer des scénarios personnalisés pour automatiser l'ouverture et la fermeture de mes volets en fonction de différents événements (ex : lever/coucher du soleil, heures spécifiques).]
+* ### [US-15 En tant qu'utilisateur, je souhaite avoir la possibilité de créer des scénarios personnalisés pour automatiser l'ouverture et la fermeture de mes volets en fonction de différents événements (ex : lever/coucher du soleil, heures spécifiques).]()
 
-* ### [US-16 En tant qu'utilisateur, je souhaite pouvoir intégrer mes volets à mon système de maison connectée (ex : Google Home, Amazon Alexa) pour les contrôler par la voix.]
+* ### [US-16 En tant qu'utilisateur, je souhaite pouvoir intégrer mes volets à mon système de maison connectée (ex : Google Home, Amazon Alexa) pour les contrôler par la voix.]()
 
-* ### [US-17 En tant qu'utilisateur, je souhaite pouvoir visualiser un historique des mouvements de mes volets pour analyser les habitudes d'utilisation.]
+* ### [US-17 En tant qu'utilisateur, je souhaite pouvoir visualiser un historique des mouvements de mes volets pour analyser les habitudes d'utilisation.]()
 
-* ### [US-18 En tant qu'administrateur, je souhaite recevoir des alertes en cas de dysfonctionnement majeur des volets pour pouvoir prendre des mesures rapidement.]
+* ### [US-18 En tant qu'administrateur, je souhaite recevoir des alertes en cas de dysfonctionnement majeur des volets pour pouvoir prendre des mesures rapidement.]()
 
-* ### [US-19 En tant qu'utilisateur, je souhaite pouvoir désactiver temporairement les capteurs de luminosité pour avoir un contrôle manuel total sur l'ouverture et la fermeture des volets.]
+* ### [US-19 En tant qu'utilisateur, je souhaite pouvoir désactiver temporairement les capteurs de luminosité pour avoir un contrôle manuel total sur l'ouverture et la fermeture des volets.]()
 
-* ### [US-20 En tant qu'utilisateur, je souhaite pouvoir personnaliser l'interface de l'application mobile pour accéder rapidement aux fonctionnalités les plus utilisées.]
+* ### [US-20 En tant qu'utilisateur, je souhaite pouvoir personnaliser l'interface de l'application mobile pour accéder rapidement aux fonctionnalités les plus utilisées.]()
 
-* ### [US-21 En tant qu'utilisateur, je souhaite pouvoir créer des profils personnalisés pour chaque pièce de ma maison, définissant des paramètres spécifiques d'ouverture et de fermeture des stores en fonction de la luminosité et de la température.]
+* ### [US-21 En tant qu'utilisateur, je souhaite pouvoir créer des profils personnalisés pour chaque pièce de ma maison, définissant des paramètres spécifiques d'ouverture et de fermeture des stores en fonction de la luminosité et de la température.]()
 
-* ### [US-22 En tant qu'utilisateur, je souhaite recevoir des recommandations intelligentes de réglages basées sur les données historiques d'utilisation et les prévisions météorologiques.]
+* ### [US-22 En tant qu'utilisateur, je souhaite recevoir des recommandations intelligentes de réglages basées sur les données historiques d'utilisation et les prévisions météorologiques.]()
 
-* ### [US-23 En tant qu'utilisateur, je souhaite avoir la possibilité de connecter mon système de stores intelligents à des stations météorologiques locales pour obtenir des informations précises sur les conditions extérieures.]
+* ### [US-23 En tant qu'utilisateur, je souhaite avoir la possibilité de connecter mon système de stores intelligents à des stations météorologiques locales pour obtenir des informations précises sur les conditions extérieures.]()
 
-* ### [US-24 En tant qu'utilisateur, je souhaite pouvoir contrôler les stores individuellement ou en groupe, pour une gestion efficace de l'environnement dans ma maison.]
+* ### [US-24 En tant qu'utilisateur, je souhaite pouvoir contrôler les stores individuellement ou en groupe, pour une gestion efficace de l'environnement dans ma maison.]()
 
-* ### [US-25 En tant qu'utilisateur, je souhaite pouvoir activer le mode "Vacances" pour simuler une présence à domicile en ajustant automatiquement les mouvements des stores.]
+* ### [US-25 En tant qu'utilisateur, je souhaite pouvoir activer le mode "Vacances" pour simuler une présence à domicile en ajustant automatiquement les mouvements des stores.]()
 
-* ### [US-26 En tant qu'utilisateur, je souhaite pouvoir recevoir des rapports périodiques sur l'utilisation et les économies d'énergie réalisées grâce au système de stores intelligents.]
+* ### [US-26 En tant qu'utilisateur, je souhaite pouvoir recevoir des rapports périodiques sur l'utilisation et les économies d'énergie réalisées grâce au système de stores intelligents.]()
 
-* ### [US-27 En tant qu'utilisateur, je souhaite pouvoir interagir avec d'autres dispositifs connectés de ma maison (ex : thermostat, éclairage) pour créer des scénarios d'automatisation avancés.]
+* ### [US-27 En tant qu'utilisateur, je souhaite pouvoir interagir avec d'autres dispositifs connectés de ma maison (ex : thermostat, éclairage) pour créer des scénarios d'automatisation avancés.]()
 
-* ### [US-28 En tant qu'administrateur, je souhaite avoir la possibilité de mettre à jour le logiciel du système de stores à distance pour bénéficier des dernières améliorations et fonctionnalités.]
+* ### [US-28 En tant qu'administrateur, je souhaite avoir la possibilité de mettre à jour le logiciel du système de stores à distance pour bénéficier des dernières améliorations et fonctionnalités.]()
 
-* ### [US-29 En tant qu'utilisateur, je souhaite avoir un aperçu visuel de l'état actuel de mes stores et de l'environnement intérieur de ma maison via l'application mobile.]
+* ### [US-29 En tant qu'utilisateur, je souhaite avoir un aperçu visuel de l'état actuel de mes stores et de l'environnement intérieur de ma maison via l'application mobile.]()
 
 
 
