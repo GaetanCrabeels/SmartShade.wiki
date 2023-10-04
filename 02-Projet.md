@@ -49,12 +49,7 @@ Le projet vise à concevoir et développer un système de stores intelligents in
 
 8. **Économies à Long Terme :** Bien que l'investissement initial puisse être plus élevé, SmartShade peut contribuer à des économies à long terme en réduisant la consommation d'énergie et en prolongeant la durée de vie des meubles et des textiles grâce à une exposition contrôlée à la lumière du soleil.
 
-## Échéancier
-1. Définition du cahier des charges : 15 octobre 2023
-2. Développement du système de contrôle (C++) : 20 novembre 2023
-3. Développement de l'application mobile (VueJS et NodeJS) : 1 Décembre 2023
-4. Tests et débogage : 10 Décembre 2023
-5. Lancement officiel : 22 Décembre 2023
+
 
 ## Livrables
 Rapports de conception détaillés, codes sources, documentation utilisateur, fichiers d'installation, rapports de tests et données d'évaluation.
