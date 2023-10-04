@@ -1,7 +1,7 @@
 # A. Description textuelle complète
 
 # Cahier des charges pour le Projet de Stores Intelligents
-## Objectif du Projet
+## Description et objectifs du projet
 Le projet vise à concevoir et développer un système de stores intelligents innovants et conviviaux, offrant un contrôle automatisé et personnalisable de l'environnement intérieur d'une maison en fonction des conditions lumineuses et thermiques. Ce système sera basé sur une technologie avancée de capteurs et sera accompagné d'une application mobile intuitive pour une utilisation simplifiée.
 
 ## Fonctionnalités Principales
