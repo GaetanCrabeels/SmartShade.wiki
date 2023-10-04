@@ -29,19 +29,26 @@ Le projet vise à concevoir et développer un système de stores intelligents in
 
 ### Rétroaction Utilisateur
 * L'application devra inclure un mécanisme permettant aux utilisateurs de donner des retours sur l'efficacité des réglages automatiques, afin d'améliorer continuellement les performances du système.
+## Valeurs ajoutées pour le client : 
 
-## Exigences Techniques
-1. Système de Contrôle (C++)
-> * Le développement en C++ devra être optimisé pour garantir une utilisation efficace des ressources matérielles, assurant ainsi une réponse rapide et fluide des stores.
-2. Application Mobile (VueJS et NodeJS)
-> * L'interface utilisateur en VueJS devra être responsive et offrir une expérience utilisateur sans accroc sur une gamme variée de dispositifs mobiles.
-> * Le backend en NodeJS devra être sécurisé et permettre une gestion efficace des données des utilisateurs.
-Sécurité
-> * Le système devra mettre en place un cryptage robuste pour protéger les données de l'utilisateur, ainsi qu'un mécanisme d'authentification sécurisé pour l'accès à distance.
+1. **Confort Personnalisé :** SmartShade permet aux utilisateurs de personnaliser leur environnement en ajustant la luminosité et la température de leur domicile selon leurs préférences personnelles. Les stores intelligents s'adaptent automatiquement aux conditions extérieures pour offrir un confort optimal.
 
-## Compatibilité
+2. **Simplicité d'Utilisation :** Grâce à l'application mobile conviviale, les utilisateurs peuvent contrôler leurs stores intelligents en toute simplicité. Ils peuvent ouvrir ou fermer les stores d'un simple toucher, définir des horaires personnalisés et surveiller les données environnementales en temps réel.
 
-L'application devra être compatible avec les versions récentes d'Android et d'iOS, garantissant ainsi une large accessibilité pour les utilisateurs.
+3. **Économie d'Énergie :** SmartShade contribue à réduire la consommation d'énergie en optimisant l'utilisation de la lumière naturelle. Les stores intelligents se ferment automatiquement lorsque la luminosité extérieure est excessive, réduisant ainsi la nécessité d'éclairage artificiel et de climatisation.
+
+4. **Santé et Bien-Être :** Les capteurs de qualité de l'air intégrés permettent de maintenir une atmosphère intérieure saine en fermant automatiquement les stores lorsque la qualité de l'air extérieur se détériore. Cela favorise la santé respiratoire et le bien-être.
+
+5. **Sécurité et Protection de la Vie Privée :** Les stores intelligents peuvent être programmés pour maintenir la sécurité en fermant automatiquement lorsque les occupants sont absents. Ils préservent également la vie privée en offrant une protection contre les regards indiscrets.
+
+6. **Réveil Naturel :** La programmation horaire permet aux utilisateurs de se réveiller naturellement avec la lumière du jour. Les stores s'ouvrent progressivement le matin pour créer une transition douce vers la journée.
+
+7. **Intégration dans la Maison Connectée :** SmartShade peut être intégré à d'autres systèmes de maison intelligente, permettant ainsi une automatisation et une gestion centralisée de l'environnement domestique. Par exemple, les stores peuvent se fermer automatiquement lorsque la maison est en mode "absence."
+
+8. **Économies à Long Terme :** Bien que l'investissement initial puisse être plus élevé, SmartShade peut contribuer à des économies à long terme en réduisant la consommation d'énergie et en prolongeant la durée de vie des meubles et des textiles grâce à une exposition contrôlée à la lumière du soleil.
+
+
+
 ## Échéancier
 1. Définition du cahier des charges : 15 octobre 2023
 2. Développement du système de contrôle (C++) : 20 novembre 2023
