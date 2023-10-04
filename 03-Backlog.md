@@ -19,7 +19,7 @@ Il respectera le règlement lié au RGPD afin de garantir une utilisation conven
 
 * ### [US-4 En tant qu'utilisateur, je souhaite pouvoir choisir le mode d'ouverture de mes volets (timer, sensor)](https://github.com/Hellisse/SmartShade/issues/14)
 
-* ### [US-5 En tant qu'utilisateur, je souhaite pouvoir programmer un horaire de fermeture et d'ouverture de mes volets afin de me faire réveiller avec la lumière naturelle et garder mon intimité le soir]((https://github.com/Hellisse/SmartShade/issues/15)
+* ### [US-5 En tant qu'utilisateur, je souhaite pouvoir programmer un horaire de fermeture et d'ouverture de mes volets afin de me faire réveiller avec la lumière naturelle et garder mon intimité le soir](https://github.com/Hellisse/SmartShade/issues/15)
 
 * ### [US-6 En tant qu'utilisateur, je souhaite que mes volets se ferment dès qu'il y a une différence de X degrés entre l'extérieur et l'intérieur afin de garder une température acceptable dans la maison](https://github.com/Hellisse/SmartShade/issues/16)
 
