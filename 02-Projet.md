@@ -2,6 +2,7 @@
 
 # Cahier des charges pour le Projet de Stores Intelligents
 ## Description et objectifs du projet
+
 Le projet vise à concevoir et développer un système de stores intelligents innovants et conviviaux, offrant un contrôle automatisé et personnalisable de l'environnement intérieur d'une maison en fonction des conditions lumineuses et thermiques. Ce système sera basé sur une technologie avancée de capteurs et sera accompagné d'une application mobile intuitive pour une utilisation simplifiée.
 
 ## Fonctionnalités Principales
@@ -29,6 +30,7 @@ Le projet vise à concevoir et développer un système de stores intelligents in
 
 ### Rétroaction Utilisateur
 * L'application devra inclure un mécanisme permettant aux utilisateurs de donner des retours sur l'efficacité des réglages automatiques, afin d'améliorer continuellement les performances du système.
+
 ## Valeurs ajoutées pour le client : 
 
 1. **Confort Personnalisé :** SmartShade permet aux utilisateurs de personnaliser leur environnement en ajustant la luminosité et la température de leur domicile selon leurs préférences personnelles. Les stores intelligents s'adaptent automatiquement aux conditions extérieures pour offrir un confort optimal.
@@ -47,25 +49,42 @@ Le projet vise à concevoir et développer un système de stores intelligents in
 
 8. **Économies à Long Terme :** Bien que l'investissement initial puisse être plus élevé, SmartShade peut contribuer à des économies à long terme en réduisant la consommation d'énergie et en prolongeant la durée de vie des meubles et des textiles grâce à une exposition contrôlée à la lumière du soleil.
 
-
-
 ## Échéancier
 1. Définition du cahier des charges : 15 octobre 2023
 2. Développement du système de contrôle (C++) : 20 novembre 2023
 3. Développement de l'application mobile (VueJS et NodeJS) : 1 Décembre 2023
 4. Tests et débogage : 10 Décembre 2023
 5. Lancement officiel : 22 Décembre 2023
-## Budget
-Le budget alloué pour le développement du système de contrôle et de l'application mobile est de 300 000 €, comprenant les coûts de développement, de matériel et de marketing.
-## Équipe de Projet
-* Chef de Projet (Responsable de la coordination et de la gestion globale)
-* Développeur C++ (Responsable du développement du système de contrôle)
-* Développeur VueJS/NodeJS (Responsable du développement de l'application mobile)
-* Ingénieur en Systèmes Embarqués (Responsable des capteurs et de l'intégration matérielle)
-* Responsable de la Sécurité des Données (Gestion de la sécurité et de la confidentialité)
+
 ## Livrables
 Rapports de conception détaillés, codes sources, documentation utilisateur, fichiers d'installation, rapports de tests et données d'évaluation.
 ## Évaluation de la Réussite
 Le succès du projet sera évalué sur la base de l'efficacité de l'automatisation, de la satisfaction de l'utilisateur (mesurée par des enquêtes et des retours), de la stabilité du système et de la conformité aux spécifications.
-## Références
-Normes de sécurité de l'industrie, technologies de capteurs avancées, fournisseurs de composants électroniques, outils de développement et bibliothèques tiers, rapports de recherche sur les tendances du marché des maisons intelligentes.
+
+## Liste des contraintes de SmartShade : 
+
+1. **Coût :** La conception et la mise en œuvre de stores intelligents peuvent entraîner des coûts initiaux élevés, notamment pour les capteurs, les moteurs, les microcontrôleurs et les applications mobiles. Les clients doivent être prêts à investir dans cette technologie.
+
+2. **Compatibilité :** Il peut y avoir des contraintes de compatibilité avec les fenêtres et les stores existants. Les systèmes SmartShade doivent être adaptés aux dimensions et aux types de fenêtres des utilisateurs.
+
+3. **Fiabilité :** Les systèmes SmartShade doivent être fiables pour fonctionner correctement et éviter tout dysfonctionnement qui pourrait perturber la vie quotidienne des utilisateurs.
+
+4. **Sécurité :** La sécurité est essentielle, en particulier pour les stores intelligents qui peuvent se déplacer automatiquement. Il faut prendre des mesures pour éviter les accidents, tels que la détection d'obstacles.
+
+5. **Alimentation électrique :** Les stores intelligents nécessitent une alimentation électrique fiable pour fonctionner. Cela peut poser des défis d'installation, en particulier pour les stores situés dans des endroits difficiles d'accès.
+
+6. **Connectivité :** Pour le contrôle à distance via une application mobile, une connectivité fiable à Internet est nécessaire. Les problèmes de connexion peuvent entraver l'expérience utilisateur.
+
+7. **Intégration :** Pour les systèmes de maison intelligente existants, l'intégration de SmartShade peut nécessiter des compétences techniques et une compatibilité avec les protocoles de communication existants.
+
+8. **Maintenance :** Les stores intelligents peuvent nécessiter une maintenance périodique pour garantir leur bon fonctionnement. Les utilisateurs doivent être prêts à entretenir le système.
+
+9. **Durabilité :** Les stores intelligents doivent être conçus pour résister à l'usure et à l'exposition aux éléments, en particulier s'ils sont installés à l'extérieur.
+
+10. **Protection des Données :** Les données collectées par les systèmes SmartShade, telles que les préférences de l'utilisateur, doivent être gérées de manière sécurisée et conforme aux réglementations sur la protection des données.
+
+11. **Complexité :** La mise en place d'un système de stores intelligents peut être complexe, en particulier pour les utilisateurs novices en matière de technologie. Une interface utilisateur conviviale est essentielle.
+
+12. **Évolutivité :** Si les utilisateurs souhaitent étendre leur système SmartShade à l'ensemble de leur maison, ils doivent prendre en compte la capacité d'évolutivité du système.
+
+En prenant en compte ces contraintes et en les gérant efficacement, un projet SmartShade peut offrir une expérience utilisateur réussie et bénéfique.
