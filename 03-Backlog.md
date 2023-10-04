@@ -1,7 +1,7 @@
 ## Utilisateurs
 
 **Utilisateur** : L'utilisateur a le droit d'accéder à l'application mobile et de se connecter à son compte pour contrôler les stores de sa maison à distance. <br>
-Il a le droit de contrôler l'ouverture, la fermeture et la position des stores à distance à l'aide de l'application, en fonction de ses besoins et préférences.
+Il a le droit de contrôler l'ouverture, la fermeture et la position des stores à distance à l'aide de l'application, en fonction de ses besoins et préférences. <br>
 **Administrateur** : L'administrateur possède les droits de gestion de l'application et des comptes utilisateurs afin de pouvoir régler en cas de besoin d'éventuels bugs ou pannes.<br>
 
 Il respectera le règlement lié au RGPD afin de garantir une utilisation conventionnelle des données utilisateur.
