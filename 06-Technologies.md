@@ -11,3 +11,11 @@ Le capteur DHT11 fournit des données brutes sous forme de valeurs numériques. 
 
 ### Logiciel nécessaire
 * IDE Arduino (https://www.arduino.cc/en/software).
+
+
+
+### Langage utilisé 
+
+* Micropython
+* Firebase (NodeJs)
+* Flutter (Application mobile)
