@@ -5,7 +5,7 @@ Utilisateur : L'utilisateur a le droit d'accéder à l'application mobile et de 
 ## User Stories
 
 * ### US-1 Je souhaite pouvoir fermer mes volets via l'application afin de diminuer la luminosité dans ma maison quand je suis absent 1/5
-* ### US-2 Je souhaite que mes volets se ferment dès qu'il y a beaucoup de luminosité afin d'assombrir ma maison 2/5
+* ### US-2 Je souhaite que mes volets se ferment dès qu'il y a beaucoup de luminosité afin d'assombrir ma maison 2/5 (https://github.com/users/Hellisse/projects/5/views/1?pane=issue&itemId=40031508)
 * ### US-3 Je souhaite savoir si mes volets sont fermés afin d'être informé de leur statut 4/5
 * ### US-4 Je souhaite pouvoir choisir le mode d'ouverture de mes volets (timer, sensor) 1/5
 * ### US-5 Je souhaite pouvoir programmer un horaire de fermeture et d'ouverture de mes volets afin de me faire réveiller avec la lumière naturelle et garder mon intimité le soir 1/5
