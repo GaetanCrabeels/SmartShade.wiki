@@ -32,3 +32,18 @@ Il respectera le règlement lié au RGPD afin de garantir une utilisation conven
 * ### [US-11 En tant qu'administrateur je souhaite pouvoir accéder à l'ordinateur contrôlant les volets afin de régler les problèmes et faire la maintenance](https://github.com/Hellisse/SmartShade/issues/21)
 
 * ### [US-12 En tant qu'utilisateur je souhaite connaître le taux de luminosité moyen de ma fenêtre afin de pouvoir régler l'ouverture/fermeture automatique des volets](https://github.com/Hellisse/SmartShade/issues/22)
+
+US-13 En tant qu'utilisateur, je souhaite pouvoir partager l'accès à la gestion des volets avec d'autres utilisateurs autorisés (ex : membres de ma famille, colocataires).
+
+US-14 En tant qu'utilisateur, je souhaite recevoir des notifications sur mon smartphone lorsque mes volets rencontrent un problème de fonctionnement.
+
+US-15 En tant qu'utilisateur, je souhaite avoir la possibilité de créer des scénarios personnalisés pour automatiser l'ouverture et la fermeture de mes volets en fonction de différents événements (ex : lever/coucher du soleil, heures spécifiques).
+
+US-16 En tant qu'utilisateur, je souhaite pouvoir intégrer mes volets à mon système de maison connectée (ex : Google Home, Amazon Alexa) pour les contrôler par la voix.
+
+US-17 En tant qu'utilisateur, je souhaite pouvoir visualiser un historique des mouvements de mes volets pour analyser les habitudes d'utilisation.
+
+US-18 En tant qu'administrateur, je souhaite recevoir des alertes en cas de dysfonctionnement majeur des volets pour pouvoir prendre des mesures rapidement.
+
+US-19 En tant qu'utilisateur, je souhaite pouvoir désactiver temporairement les capteurs de luminosité pour avoir un contrôle manuel total sur l'ouverture et la fermeture des volets.
+
