@@ -24,7 +24,7 @@
    - [Développement mobile](https://github.com/Hellisse/SmartShade/wiki/04-Int%C3%A9gration#d%C3%A9veloppement-mobile)
    - [Sécurité](https://github.com/Hellisse/SmartShade/wiki/04-Int%C3%A9gration#s%C3%A9curit%C3%A9)
    - [Gestion de données](https://github.com/Hellisse/SmartShade/wiki/04-Int%C3%A9gration#gestion-de-donn%C3%A9es)
-5. [Sprints]
+5. [Sprints](https://github.com/Hellisse/SmartShade/wiki/05-Sprints)
 6. [Technologies](https://github.com/Hellisse/SmartShade/wiki/06-Technologies)
 7. [Méthodologie]
    - [Bonnes Pratiques]
