@@ -1,9 +1,16 @@
 ## Utilisateurs
 
-Utilisateur : L'utilisateur a le droit d'accéder à l'application mobile et de se connecter à son compte pour contrôler les stores de sa maison à distance. Il a le droit de contrôler l'ouverture, la fermeture et la position des stores à distance à l'aide de l'application, en fonction de ses besoins et préférences.
-* ### [US-1 En tant qu'utilisateur, je souhaite pouvoir fermer mes volets via l'application afin de diminuer la luminosité dans ma maison quand je suis absent]
+**Utilisateur** : L'utilisateur a le droit d'accéder à l'application mobile et de se connecter à son compte pour contrôler les stores de sa maison à distance. <br>
+Il a le droit de contrôler l'ouverture, la fermeture et la position des stores à distance à l'aide de l'application, en fonction de ses besoins et préférences.
+**Administrateur** : L'administrateur possède les droits de gestion de l'application et des comptes utilisateurs afin de pouvoir régler en cas de besoin d'éventuels bugs ou pannes.<br>
+
+Il respectera le règlement lié au RGPD afin de garantir une utilisation conventionnelle des données utilisateur.
+
 
 ## User Stories
+
+
+* ### [US-1 En tant qu'utilisateur, je souhaite pouvoir fermer mes volets via l'application afin de diminuer la luminosité dans ma maison quand je suis absent]
 
 * ### [US-2 En tant qu'utilisateur, je souhaite que mes volets se ferment dès qu'il y a beaucoup de luminosité afin d'assombrir ma maison](https://github.com/users/Hellisse/projects/5/views/1?pane=issue&itemId=40031508)
 
