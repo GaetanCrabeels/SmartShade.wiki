@@ -5,7 +5,6 @@ Il a le droit de contrôler l'ouverture, la fermeture et la position des stores 
 
 
 **Administrateur** : L'administrateur possède les droits de gestion de l'application et des comptes utilisateurs afin de pouvoir régler en cas de besoin d'éventuels bugs ou pannes.<br>
-
 Il respectera le règlement lié au RGPD afin de garantir une utilisation conventionnelle des données utilisateur.
 
 
