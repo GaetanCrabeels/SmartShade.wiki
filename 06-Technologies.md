@@ -17,5 +17,5 @@ Le capteur DHT11 fournit des données brutes sous forme de valeurs numériques. 
 ### Langage utilisé 
 
 * Micropython
-* Firebase (NodeJs)
+* Firebase (NodeJs + DB)
 * Flutter (Application mobile)
