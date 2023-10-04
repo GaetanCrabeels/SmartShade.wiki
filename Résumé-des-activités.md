@@ -1,8 +1,8 @@
 Sur cette rubrique nous parlerons de nos différents sprints et réunions sous forme de condensé écrit.
 
-Sprint 1 : 
+## Sprint 1 : 
 
-## Responsable : Gaëtan Crabeels
+### Responsable : Gaëtan Crabeels
 
 <details>
 <summary> A. Sprint Planning Meeting (+responsable) : </summary></br>
@@ -53,7 +53,7 @@ Le mercredi, samedi et parfois le jeudi soir.
 </details>
 
 
-Sprint 2 : 
+## Sprint 2 : 
 
 
 <details>
