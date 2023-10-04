@@ -11,8 +11,7 @@ Le groupe de projet s'est organisé via pendant des réunions qui se déroulent 
 Pendant ce sprint nous avons composé les différentes US et procéder à la répartition de celles-ci.
 
 Malgré que nous n'ayons pas mesuré le poids en point des US, nous avons atteint les objectifs que nous nous étions fixé à la fin de notre première réunion à savoir : Création US, Rédaction des différents points du Wiki afin que notre projet soit à jour pour les objectifs de la prochaine séance.
-
-
+</details>
 
 <details>
 <summary> B. Daily Scrum Meeting (+responsable) : </summary></br> 
