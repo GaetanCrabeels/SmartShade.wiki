@@ -7,10 +7,11 @@ Sur cette rubrique nous parlerons de nos différents sprints et réunions sous f
 <details>
 <summary> A. Sprint Planning Meeting (+responsable) : </summary></br>
 
-Le groupe de projet s'est organisé via pendant des réunions qui se déroulent le samedi en milieu de journée ainsi que le mercredi afin de faire un sprint review.
-Pendant ce sprint nous avons composé les différentes US et procéder à la répartition de celles-ci.
+> Le groupe de projet s'est organisé via pendant des réunions qui se déroulent le samedi en milieu de journée ainsi que le mercredi afin de faire un 
+ sprint review.
+> Pendant ce sprint nous avons composé les différentes US et procéder à la répartition de celles-ci.
 
-Malgré que nous n'ayons pas mesuré le poids en point des US, nous avons atteint les objectifs que nous nous étions fixé à la fin de notre première réunion à savoir : Création US, Rédaction des différents points du Wiki afin que notre projet soit à jour pour les objectifs de la prochaine séance.
+> Malgré que nous n'ayons pas mesuré le poids en point des US, nous avons atteint les objectifs que nous nous étions fixé à la fin de notre première réunion à savoir : Création US, Rédaction des différents points du Wiki afin que notre projet soit à jour pour les objectifs de la prochaine séance.
 </details>
 
 <details>
@@ -18,12 +19,12 @@ Malgré que nous n'ayons pas mesuré le poids en point des US, nous avons attein
 
 * Comment avez-vous communiqué entre vous durant le sprint ? Quand ? Qui ? Avec quels outils ? Pour le daily Scrum et en dehors ?
 
-Grâce à Discord, nous avons créé un serveur Discord propre à notre projet avec des canaux spécifiques en lien avec les parties du projet.
+> Grâce à Discord, nous avons créé un serveur Discord propre à notre projet avec des canaux spécifiques en lien avec les parties du projet.
 Chaque Mercredi et samedi, une réunion est prévue à horaire variable décidé au préalable avec l'équipe.
 Hors mis l'équipe informatique, un contact avec la cliente a été organisé afin de discuter avec elle lors d'une interview.
 
 * Avez-vous eu l'occasion d'oganiser parfois des Daily Scrum Mettings ? Alternatives ? Quand vous rencontrez-vous ?
-Pas pour l'instant.
+> Pas pour l'instant.
 Nous envisageons d'organiser une réunion au soir du jeudi afin de faire une réunion de sprint retrospective.
 Le mercredi, samedi et parfois le jeudi soir.
 </details>
@@ -33,9 +34,11 @@ Le mercredi, samedi et parfois le jeudi soir.
 <summary> C. Sprint Review (+responsable) : </summary></br>
 
 * Comment s'est passé la démo ? Quels sont les commentaires et l'avis du client ?
+> Démo peu concrète, explication des nécessités du projet, bon pitch mais pas démonstration.
 * Quel est l'impact sur la suite du projet ? 
-> (Note: essayer de rendre la démo agréable à regarder, réexpliquer le conrexte, monter que ça marche et que c'est utile, avec des scénarios qui ont du sens)
-> (L'objectif est de montrer le résultat obtenu, pas l'analyse ou les maquettes !)
+
+Nous devons avancer de manière concrète sur le projet en imprimant les différentes parties du projet et commencer à ériger une application.
+
 
 </details>
 
@@ -43,7 +46,9 @@ Le mercredi, samedi et parfois le jeudi soir.
 <summary> D. Sprint Retrospective (+responsable) : </summary></br>
 
 * Comment le sprint s'est-il déroulé ?
+> Problème pour se synchroniser niveau organisation, prise de retard sur certains points, peu d'avancement concret mais beaucoup de projection sur l'organisation et les nécessités du projet.
 * Qu'est-ce qui s'est bien passé
+
 * Qu'est-ce qui devrait ête changé ? Comment faire pour le changer ?
 * Que pensez-vous... : 
   * des résultats obtenus ?
