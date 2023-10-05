@@ -97,13 +97,21 @@ Nous devons avancer de manière concrète sur le projet en imprimant les différ
 <summary> D. Sprint Retrospective (+responsable) : </summary></br>
 
 * Comment le sprint s'est-il déroulé ?
-* Qu'est-ce qui s'est bien passé
-* Qu'est-ce qui devrait ête changé ? Comment faire pour le changer ?
+Bon avancement théorique du projet, mise en place de la structure de la documentation, des horaires de réunions, pitchs.
+Problème pour que tout le monde soit là en réunion.
+* Qu'est-ce qui devrait être changé ? Comment faire pour le changer ?
+Possibilité de comptes-rendus des réunions pour faire du travail en asynchrone pour satisfaire les horaires de vie disparates.
+Comme ça n'importe qui peut travailler n'importe quand en se basant sur ce cahier d'avancement
+
 * Que pensez-vous... : 
   * des résultats obtenus ?
+Satisfaisant mais des résultats concrets sont attendus pour le prochain sprint
   * de l'efficacité de l'équipe ? Des relations dans l'équipe ?
-  * de vos méthodes de tavail ? Des outils que vous utilisez ?
-  * de ce que vous pouriez faire pour améliorer votre productivité ?
+Difficulté de symbiose, mais bonne ambiance et entente
+  * de vos méthodes de travail ? Des outils que vous utilisez ?
+Discord est un bon outil, on a dédié un canal à chaque partie du projet, clokify est pratique mais il est difficile de s'en souvenir
+  * de ce que vous pourriez faire pour améliorer votre productivité ?
+Meilleure organisation ou du moins une organisation plus flexible afin que tout le monde puisse travailler à son rythme
 </details>
 
 
