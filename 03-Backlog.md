@@ -11,9 +11,9 @@ Il respectera le règlement lié au RGPD afin de garantir une utilisation conven
 ## User Stories
 
 
-* ### [US-1 En tant qu'utilisateur, je souhaite pouvoir personnaliser l'interface de l'application mobile pour accéder rapidement aux fonctionnalités les plus utilisées.]
+* ### [US-1 En tant qu'utilisateur, je souhaite pouvoir personnaliser l'interface de l'application mobile pour accéder rapidement aux fonctionnalités les plus utilisées]
 
-* ### [US-2 En tant qu'utilisateur, je souhaite avoir la possibilité de connecter mon système de stores intelligents à des stations météorologiques locales pour obtenir des informations précises sur les conditions extérieures.]
+* ### [US-2 En tant qu'utilisateur, je souhaite avoir la possibilité de connecter mon système de stores intelligents à des stations météorologiques locales pour obtenir des informations précises sur les conditions extérieures]
 
 * ### [US-3 En tant qu'utilisateur, je souhaite savoir si mes volets sont fermés afin d'être informé de leur statut](https://github.com/Hellisse/SmartShade/issues/13)
 
