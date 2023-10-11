@@ -14,8 +14,27 @@ Le capteur DHT11 fournit des données brutes sous forme de valeurs numériques. 
 
 
 
-### Langage utilisé 
+## Langage utilisé 
 
 * Micropython
-* Firebase (NodeJs + DB)
-* Flutter (Application mobile)
+### Firebase (NodeJs + DB)
+**Facilité de mise en route** : En utilisant Firebase, nous bénéficierons d'une courbe d'apprentissage modérée, ce qui nous permettra de commencer notre projet plus rapidement. Les outils prêts à l'emploi de Firebase nous éviteront de devoir créer des solutions personnalisées dès le début, accélérant ainsi notre démarrage.
+
+**Rapidité de développement** : Les services intégrés de Firebase, tels que l'authentification, la base de données en temps réel et l'hébergement web, nous permettront de développer plus rapidement les fonctionnalités essentielles de notre application. Cela sera particulièrement précieux lorsque nous chercherons à valider rapidement notre concept.
+
+**Gestion des données en temps réel** : La base de données en temps réel de Firebase est un atout essentiel pour notre projet, car elle permet de stocker et de synchroniser rapidement les données liées aux capteurs de luminosité, de température et de qualité de l'air.
+
+**Intégration avec Node.js** : Même si nous en sommes au début du projet, l'intégration de Firebase avec Node.js nous donnera la flexibilité nécessaire pour développer des fonctionnalités backend personnalisées au fur et à mesure de l'évolution de notre application.
+
+**Évolutivité future** : Firebase est conçu pour évoluer avec notre projet. Nous pourrons commencer par utiliser ses fonctionnalités de base et explorer des fonctionnalités plus avancées à mesure que nos besoins spécifiques se développent.
+
+**Soutien de la communauté des développeurs et documentation complète** : Firebase est appuyé par une communauté active de développeurs et propose une documentation complète. Cela nous aidera à résoudre les problèmes potentiels et à obtenir un soutien précieux tout au long du développement de notre projet.
+
+### Flutter (Application mobile)
+**Interface utilisateur riche et personnalisable** : Flutter offre une grande flexibilité dans la création d'interfaces utilisateur riches et personnalisées. Cela nous permet de concevoir des interfaces pour notre application de contrôle de volets qui répondent parfaitement à nos besoins spécifiques et offrent une expérience utilisateur fluide.
+
+**Communauté active et support de Google** : Flutter bénéficie d'une communauté de développeurs active et du soutien de Google. Cela signifie que nous aurons accès à une documentation complète, à des exemples de code et à un support en cas de problèmes.
+
+**Réutilisation de code** : La capacité de réutiliser le code sur plusieurs plateformes réduit les efforts de développement, ce qui est particulièrement utile pour notre projet, car nous ciblons à la fois iOS et Android.
+
+**Écosystème en croissance** : L'écosystème Flutter ne cesse de s'agrandir, avec de nombreuses bibliothèques tierces et des plugins qui peuvent nous aider à intégrer des fonctionnalités spécifiques à notre projet.
