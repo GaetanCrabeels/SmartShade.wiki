@@ -14,9 +14,17 @@ Le capteur DHT11 fournit des données brutes sous forme de valeurs numériques. 
 Nous avons décidé d'utiliser, pour notre projet, une carte Arduino car celle-ci était la mieux désignée pour la création de notre prototype. 
 Notre autre choix était d'utiliser un Raspberry pi. Bien que les 2 supports nous permettent de réaliser notre prototype, ils ne font pas exactement la même chose. 
 
-#### Carte Arduino
+#### Carte Arduino : 
 
-#### Raspberry pi  
+1. Il s'agit d'une carte électronique avec microcontrôleur, ce qui signifie qu'elle est principalement conçu pour le contrôle de périphériques électroniques. Il a des entrées/sorties numériques et analogiques pour se connecter à des capteurs, des actionneurs, etc.
+2. La carte est simple à utiliser et permet de la prendre en main assez rapidement.
+3. Elle est principalement utilisé pour des projets où la réactivité en temps réel est essentielle, comme la robotique, les capteurs et les actionneurs simples, les projets embarqués.
+4. Moins chère qu'un Raspberry Pi.
+5. Elle peut être connecté à des périphériques via des broches GPIO (entrées/sorties), mais la connectivité réseau est limitée.
+6. Pas de stockage interne important (généralement pas de stockage persistant).
+
+#### Raspberry pi :
+
 
 ### Logiciel nécessaire
 * IDE Arduino (https://www.arduino.cc/en/software).
