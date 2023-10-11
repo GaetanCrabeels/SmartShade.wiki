@@ -12,6 +12,11 @@ Le capteur DHT11 fournit des données brutes sous forme de valeurs numériques. 
 ### Support 
 
 Nous avons décide d'utiliser, pour notre projet, une carte Arduino car celle-ci etait la mieux désigné pour la création de notre prototype. 
+Notre autre choix était d'utiliser un Raspberry pi. Bien que les 2 support nous permettent de réaliser notre prototype, ils ne font exactement la meme chose. 
+
+#### Carte Arduino
+
+#### Raspberry pi  
 
 ### Logiciel nécessaire
 * IDE Arduino (https://www.arduino.cc/en/software).
