@@ -9,6 +9,10 @@ Le capteur DHT11 fournit des données brutes sous forme de valeurs numériques. 
 * Fils de connexion et une breadboard
 * Un ordinateur avec l'IDE Arduino installé 
 
+### Support 
+
+Nous avons décide d'utiliser, pour notre projet, une carte Arduino car celle-ci etait la mieux désigné pour la création de notre prototype. 
+
 ### Logiciel nécessaire
 * IDE Arduino (https://www.arduino.cc/en/software).
 
