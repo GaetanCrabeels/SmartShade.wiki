@@ -23,7 +23,7 @@ Il respectera le règlement lié au RGPD afin de garantir une utilisation conven
 
 * ### [US-6 En tant qu'utilisateur, je souhaite qu'il y ait une sécurité au niveau du moteur afin d'éviter de casser le moteur si je m'appuie dessus](https://github.com/Hellisse/SmartShade/issues/19)
 
-* ### [US-7 En tant qu'utilisateur, je souhaite avoir une association sécurisée aux volets afin de 
+* ### [US-7 En tant qu'utilisateur, je souhaite avoir une association sécurisée aux volets afin de limiter l'accès aux volets]
 (https://github.com/Hellisse/SmartShade/issues/20)
 * ### [US-8 En tant qu'administrateur, je souhaite recevoir des alertes en cas de dysfonctionnement majeur des volets pour pouvoir prendre des mesures rapidement]()
 * ### [US-9 En tant qu'utilisateur, je souhaite avoir un aperçu visuel de l'état actuel de mes stores et de l'environnement intérieur de ma maison via l'application mobile.]()
