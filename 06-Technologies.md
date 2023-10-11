@@ -25,6 +25,13 @@ Notre autre choix était d'utiliser un Raspberry pi. Bien que les 2 supports nou
 
 #### Raspberry pi :
 
+1. C'est un ordinateur monocarte complet avec un processeur, de la RAM, des ports USB, HDMI, Ethernet, etc. Il peut fonctionner comme un ordinateur de bureau et exécuter un système d'exploitation complet comme Linux.
+2. Son matérielle et de son système d'exploitation étant plus important, il peut être un peu plus compliqué à configurer et à utiliser, mais il offre une plus grande flexibilité.
+3. Idéal pour des projets qui nécessitent une connectivité Internet, des interfaces graphiques, la diffusion multimédia, le serveur web, etc.
+4. Plus flexible en termes de choix de langage.
+5. Généralement plus coûteux qu'une carte Arduino.
+6. Posséde une connectivité réseau intégrée (Ethernet ou Wi-Fi), ce qui en fait un choix plus adapté aux projets liés à Internet.
+7. Stockage plus important car Utilise une carte microSD pour le stockage du système d'exploitation et des données.
 
 ### Logiciel nécessaire
 * IDE Arduino (https://www.arduino.cc/en/software).
