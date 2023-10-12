@@ -53,9 +53,14 @@ Le mercredi, samedi et parfois le jeudi soir.
 
 ## Sprint 2 : 
 
+### Responsable Henri Heunen
 
 <details>
 <summary> A. Sprint Planning Meeting (+responsable) : </summary></br>
+
+* Attribution des US persos
+* Définition et achat du matériel nécessaire au projet
+* Diagramme des flux
 
 * Liste des US choisies, total de point (ou heures)
 * Liste des aspects intéressant du déroulement, les points de désaccord, si vous avez utiliser le sprint planning poker, etc… </br>
