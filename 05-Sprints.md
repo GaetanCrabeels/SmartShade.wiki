@@ -61,25 +61,14 @@ Le mercredi, samedi et parfois le jeudi soir.
 * Attribution des US persos
 * Définition et achat du matériel nécessaire au projet
 * Diagramme des flux
-
-* Liste des US choisies, total de point (ou heures)
-* Liste des aspects intéressant du déroulement, les points de désaccord, si vous avez utiliser le sprint planning poker, etc… </br>
-> (Note: Toute l'équipe participe pour décider ensemble ce qui sera réalisé, en estimant ensemble le temps nécessaire pour réaliser une tâche.)
-</br>
-
-> (Note: Les US susceptibles d'être intégrées au backlog doivent être bien préparées avant le sprint meeting. Attention à la Vélocité. ) 
-</details>
+* Achat du matériel nécessaire : différentscapteurs, cartes arduinos.
+* Mise en place du processus pour faire une maquette du projet.
 
 
-
-<details>
 <summary> B. Daily Scrum Meeting (+responsable) : </summary></br> 
 
-* Comment avez-vous communiqué entre vous durant le sprint ? Quand ? Qui ? Avec quels outils ? Pour le daily Scrum et en dehors ?
-* Avez-vous eu l'occasion d'oganiser parfois des Daily Scrum Mettings ? Alternatives ? Quand vous rencontrez-vous ?
-> (Note: essayer de garder un daily scrum court, que chacun présente brièvement ce qu'il a fait hier, ce qu'il fait aujourd'hui et sur quoi il aurait beoin d'aide.)
-</details>
-
+Actuellement nous procédons par deux réunions par semaine avec tout les membres du groupe. Une le samedi et une le mercredi. Afin de mettre au point l'avancement de chaque participants au projet, et nous y planifions les choses à faire ou à mettre en place d'ici la réunion suivante.
+Parallèlement à ces deux réunions nous mettons a jour sur notre groupe discord la liste des objectifs de la semaine et l'organisation des différents aspects du projet où il faut avancer (Wiki, US, heure de réunions, achat du matériel).
 
 <details>
 <summary> C. Sprint Review (+responsable) : </summary></br>
