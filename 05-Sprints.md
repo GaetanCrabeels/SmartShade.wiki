@@ -63,6 +63,8 @@ Le mercredi, samedi et parfois le jeudi soir.
 * Diagramme des flux
 * Achat du matériel nécessaire : différents capteurs, cartes arduinos.
 * Mise en place du processus pour faire une maquette du projet.
+* US 1 
+* US 3 
 </details>
 
 <details>
