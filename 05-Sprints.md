@@ -3,7 +3,7 @@
 ### Responsable : Gaëtan Crabeels
 
 <details>
-<summary> A. Sprint Planning Meeting (+responsable) : </summary></br>
+<summary> A. Sprint Planning Meeting (Gaëtan Crabeels) : </summary></br>
 
 Le groupe de projet s'est organisé via pendant des réunions qui se déroulent le samedi en milieu de journée ainsi que le mercredi afin de faire un sprint review.
 Pendant ce sprint nous avons composé les différentes US et procéder à la répartition de celles-ci.
@@ -12,7 +12,7 @@ Malgré que nous n'ayons pas mesuré le poids en point des US, nous avons attein
 </details>
 
 <details>
-<summary> B. Daily Scrum Meeting (+responsable) : </summary></br> 
+<summary> B. Daily Scrum Meeting (Gaëtan Crabeels) : </summary></br> 
 
 * Comment avez-vous communiqué entre vous durant le sprint ? Quand ? Qui ? Avec quels outils ? Pour le daily Scrum et en dehors ?
 
@@ -28,7 +28,7 @@ Le mercredi, samedi et parfois le jeudi soir.
 
 
 <details>
-<summary> C. Sprint Review (+responsable) : </summary></br>
+<summary> C. Sprint Review (Gaëtan Crabeels) : </summary></br>
 
 * Comment s'est passé la démo ? Quels sont les commentaires et l'avis du client ?
 * Quel est l'impact sur la suite du projet ? 
@@ -38,7 +38,7 @@ Le mercredi, samedi et parfois le jeudi soir.
 </details>
 
 <details>
-<summary> D. Sprint Retrospective (+responsable) : </summary></br>
+<summary> D. Sprint Retrospective (Gaëtan Crabeels) : </summary></br>
 
 * Comment le sprint s'est-il déroulé ?
 * Qu'est-ce qui s'est bien passé
@@ -61,7 +61,7 @@ Le mercredi, samedi et parfois le jeudi soir.
 * Attribution des US persos
 * Définition et achat du matériel nécessaire au projet
 * Diagramme des flux
-* Achat du matériel nécessaire : différentscapteurs, cartes arduinos.
+* Achat du matériel nécessaire : différents capteurs, cartes arduinos.
 * Mise en place du processus pour faire une maquette du projet.
 </details>
 
