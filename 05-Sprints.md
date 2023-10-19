@@ -78,7 +78,7 @@ Parallèlement à ces deux réunions nous mettons à jour sur notre groupe disco
 </details>
 
 <details>
-<summary> C. Sprint Review (+responsable) : </summary></br>
+<summary> C. Sprint Review (Henri Heunen) : </summary></br>
 
 À ce stade du projet nous n'avons pas eu l'occasion d'énormément d'avancer ni de chacune de notre côté ni sur la démo. Étant plus focalisé sur l'apprentissage des divers techniques que nous allons employer. Nous pensons pouvoir à la fin du sprint 3 faire une grande avancée en capitalisant sur l'expérience accumulée lors de ses deux premiers sprints.
 Néanmoins nous ne sommes pas perdus dans notre projet. Nous avons déjà une première ébauche de notre application et nous savons où nous allons et vers quel produit final nous allons présenter. 
