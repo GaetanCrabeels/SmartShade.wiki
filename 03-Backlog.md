@@ -19,7 +19,7 @@ Il respectera le règlement lié au RGPD afin de garantir une utilisation conven
 
 * ### [US-4 En tant qu'utilisateur, je souhaite que mes volets se ferment dès qu'il y a beaucoup de luminosité afin d'assombrir ma maison](https://github.com/Hellisse/SmartShade/issues/12)
 
-* ### [En tant qu'utilisateur, je souhaite que mes volets se ferment dès qu'il y a une différence de X degrés entre l'extérieur et l'intérieur afin de garder une température acceptable dans la maison](https://github.com/Hellisse/SmartShade/issues/16)
+* ### [US-5 En tant qu'utilisateur, je souhaite que mes volets se ferment dès qu'il y a une différence de X degrés entre l'extérieur et l'intérieur afin de garder une température acceptable dans la maison](https://github.com/Hellisse/SmartShade/issues/16)
 
 * ### [US-6 En tant qu'utilisateur, je souhaite qu'il y ait une sécurité au niveau du moteur afin d'éviter de casser le moteur si je m'appuie dessus](https://github.com/Hellisse/SmartShade/issues/19)
 
