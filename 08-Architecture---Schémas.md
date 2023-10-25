@@ -4,7 +4,7 @@
 
 ## Schémas utiles : 
 
-# Schéma Logique et Physique : 
+# Schéma Physique et Logique: 
 ![Diagramme vierge](https://github.com/Hellisse/SmartShade/assets/92713802/42c6d60f-6b68-4a19-92c5-6b1bc6342b4e)
 
 # Diagramme de flux : 
