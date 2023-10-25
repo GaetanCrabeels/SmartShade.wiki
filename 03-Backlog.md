@@ -29,7 +29,7 @@ Il respectera le règlement lié au RGPD afin de garantir une utilisation conven
 * ### [US-10 En tant qu'utilisateur, je souhaite pouvoir choisir le mode d'ouverture de mes volets](https://github.com/Hellisse/SmartShade/issues/14) 
 * ### [US-11 En tant qu'utilisateur, je souhaite pouvoir programmer un horaire de fermeture et d'ouverture de mes volets afin de me faire réveiller avec la lumière naturelle et garder mon intimité le soir](https://github.com/Hellisse/SmartShade/issues/15)
 
-* ### [US-12 En tant qu'utilisateur, je souhaite pouvoir désactiver temporairement les capteurs de luminosité pour avoir un contrôle manuel total sur l'ouverture et la fermeture des volets](https://github.com/Hellisse/SmartShade/issues/41°(US-PERSO MICKAEL PARFONDRY)
+* ### [US-12 En tant qu'utilisateur, je souhaite pouvoir désactiver temporairement les capteurs de luminosité pour avoir un contrôle manuel total sur l'ouverture et la fermeture des volets](https://github.com/Hellisse/SmartShade/issues/41)(US-PERSO MICKAEL PARFONDRY)
 
 * ### [US-13 En tant qu'utilisateur, je souhaite pouvoir fermer mes volets via l'application afin de diminuer la luminosité dans ma maison quand je suis absent](https://github.com/Hellisse/SmartShade/issues/11)
 
