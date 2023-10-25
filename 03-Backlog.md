@@ -57,7 +57,7 @@ Il respectera le règlement lié au RGPD afin de garantir une utilisation conven
 
 * ### [US-25  En tant qu'utilisateur, je souhaite recevoir des recommandations intelligentes de réglages basées sur les données historiques d'utilisation et les prévisions météorologiques.](https://github.com/Hellisse/SmartShade/issues/39)
 
-* ### [US-26 En tant qu'utilisateur, je souhaite pouvoir interagir avec d'autres dispositifs connectés de ma maison (ex : thermostat, éclairage) pour créer des scénarios d'automatisation avancés.](https://github.com/Hellisse/SmartShade/issues/25)
+* ### [US-26 En tant qu'utilisateur, je souhaite pouvoir interagir avec d'autres dispositifs connectés de ma maison (ex : thermostat, éclairage) pour créer des scénarios d'automatisation avancés.](https://github.com/Hellisse/SmartShade/issues/34)
 
 * ### [US-27 En tant qu'utilisateur, je souhaite pouvoir intégrer mes volets à mon système de maison connectée (ex : Google Home, Amazon Alexa) pour les contrôler par la voix.](https://github.com/Hellisse/SmartShade/issues/44)
 
