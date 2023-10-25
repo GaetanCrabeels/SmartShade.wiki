@@ -17,9 +17,9 @@ Il respectera le règlement lié au RGPD afin de garantir une utilisation conven
 
 * ### [US-3 En tant qu'utilisateur, je souhaite savoir si mes volets sont fermés afin d'être informé de leur statut](https://github.com/Hellisse/SmartShade/issues/13)
 
-* ### [US-4 En tant qu'utilisateur, je souhaite que mes volets se ferment dès qu'il y a beaucoup de luminosité afin d'assombrir ma maison](https://github.com/Hellisse/SmartShade/issues/12) (US-PERSO EL-AJMI MOSBAH)
+* ### [US-4 En tant qu'utilisateur, je souhaite que mes volets se ferment dès qu'il y a beaucoup de luminosité afin d'assombrir ma maison](https://github.com/Hellisse/SmartShade/issues/12)(US-PERSO EL-AJMI MOSBAH)
 
-* ### [US-5 En tant qu'utilisateur, je souhaite que mes volets se ferment dès qu'il y a une différence de X degrés entre l'extérieur et l'intérieur afin de garder une température acceptable dans la maison](https://github.com/Hellisse/SmartShade/issues/16) (US-PERSO OSCAR MISSON)
+* ### [US-5 En tant qu'utilisateur, je souhaite que mes volets se ferment dès qu'il y a une différence de X degrés entre l'extérieur et l'intérieur afin de garder une température acceptable dans la maison](https://github.com/Hellisse/SmartShade/issues/16)(US-PERSO OSCAR MISSON)
 
 * ### [US-6 En tant qu'utilisateur, je souhaite qu'il y ait une sécurité au niveau du moteur afin d'éviter de casser le moteur si je m'appuie dessus](https://github.com/Hellisse/SmartShade/issues/19)
 
@@ -29,7 +29,7 @@ Il respectera le règlement lié au RGPD afin de garantir une utilisation conven
 * ### [US-10 En tant qu'utilisateur, je souhaite pouvoir choisir le mode d'ouverture de mes volets](https://github.com/Hellisse/SmartShade/issues/14) 
 * ### [US-11 En tant qu'utilisateur, je souhaite pouvoir programmer un horaire de fermeture et d'ouverture de mes volets afin de me faire réveiller avec la lumière naturelle et garder mon intimité le soir](https://github.com/Hellisse/SmartShade/issues/15)
 
-* ### [US-12 En tant qu'utilisateur, je souhaite pouvoir désactiver temporairement les capteurs de luminosité pour avoir un contrôle manuel total sur l'ouverture et la fermeture des volets](https://github.com/Hellisse/SmartShade/issues/41) (US-PERSO MICKAEL PARFONDRY)
+* ### [US-12 En tant qu'utilisateur, je souhaite pouvoir désactiver temporairement les capteurs de luminosité pour avoir un contrôle manuel total sur l'ouverture et la fermeture des volets](https://github.com/Hellisse/SmartShade/issues/41°(US-PERSO MICKAEL PARFONDRY)
 
 * ### [US-13 En tant qu'utilisateur, je souhaite pouvoir fermer mes volets via l'application afin de diminuer la luminosité dans ma maison quand je suis absent](https://github.com/Hellisse/SmartShade/issues/11)
 
