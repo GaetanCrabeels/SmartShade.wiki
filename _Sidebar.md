@@ -30,12 +30,12 @@
    - [Bonnes Pratiques]
    - [Organisation du code]
    - [Git]
-8. [Architecture Schémas]
-   - [Structure de l'application]
+8. [Architecture Schémas](https://github.com/Hellisse/SmartShade/wiki/08-Architecture---Sch%C3%A9mas)
+   - [Structure de l'application](https://github.com/Hellisse/SmartShade/wiki/08-Architecture---Sch%C3%A9mas#structure-de-lapplication)
    - [DB]
    - [API]
    - [Fonctionnement]
-   - [Schémas utiles]
+   - [Schémas utiles](https://github.com/Hellisse/SmartShade/wiki/08-Architecture---Sch%C3%A9mas#sch%C3%A9mas-utiles-)
 9. [Testing]
    - [Tests Unitaires]
    - [Tests d'intégration]
