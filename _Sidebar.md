@@ -49,5 +49,5 @@
 15. [Manuel d'installation]
 16. [Ressources]
 17. [Résumés personnels]
-18. [US personnelles]
+18. [US personnelles](https://github.com/Hellisse/SmartShade/wiki/19-US-personnelles---vid%C3%A9os)
 19. [Vidéo + Screenshots]
