@@ -25,7 +25,7 @@ Il respectera le règlement lié au RGPD afin de garantir une utilisation conven
 
 * ### [US-7 En tant qu'utilisateur, je souhaite avoir une association sécurisée aux volets afin de limiter l'accès aux volets](https://github.com/Hellisse/SmartShade/issues/20)
 * ### [US-8 En tant qu'administrateur, je souhaite recevoir des alertes en cas de dysfonctionnement majeur des volets pour pouvoir prendre des mesures rapidement](https://github.com/Hellisse/SmartShade/issues/42)
-* ### [US-9 En tant qu'utilisateur, je souhaite avoir un aperçu visuel de l'état actuel de mes stores et de l'environnement intérieur de ma maison via l'application mobile.](https://github.com/Hellisse/SmartShade/issues/32)
+* ### [US-9 En tant qu'utilisateur, je souhaite avoir un aperçu visuel de l'état actuel de mes stores et de l'environnement intérieur de ma maison via l'application mobile.](https://github.com/Hellisse/SmartShade/issues/32)(US Perso Morgan Holsters)
 * ### [US-10 En tant qu'utilisateur, je souhaite pouvoir choisir le mode d'ouverture de mes volets](https://github.com/Hellisse/SmartShade/issues/14) 
 * ### [US-11 En tant qu'utilisateur, je souhaite pouvoir programmer un horaire de fermeture et d'ouverture de mes volets afin de me faire réveiller avec la lumière naturelle et garder mon intimité le soir](https://github.com/Hellisse/SmartShade/issues/15)
 
