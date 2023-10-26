@@ -17,7 +17,7 @@ Oscar MISSON | MissonO |  [US05](https://github.com/Hellisse/SmartShade/issues/1
 
 ## Liens utiles 
 
-[Notre rubrique des activités](https://github.com/Hellisse/SmartShade/wiki/R%C3%A9sum%C3%A9-des-activit%C3%A9s)
+[Notre rubrique des activités](https://github.com/Hellisse/SmartShade/wiki/05-Sprints)
 
 [Notre application]()
 
