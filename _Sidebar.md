@@ -12,9 +12,9 @@
 
 2. [Projet](https://github.com/Hellisse/SmartShade/wiki/02-Projet)
    - [Description](https://github.com/Hellisse/SmartShade/wiki/02-Projet#description-et-objectifs-du-projet)
-   - [Maquettes]
    - [Valeur ajoutée](https://github.com/Hellisse/SmartShade/wiki/02-Projet#valeurs-ajout%C3%A9es-pour-le-client-)
    - [Contraintes](https://github.com/Hellisse/SmartShade/wiki/02-Projet#liste-des-contraintes-de-smartshade-)
+   - [Maquettes](https://github.com/Hellisse/SmartShade/wiki/02-Projet#maquettes)
 3. [Backlog](https://github.com/Hellisse/SmartShade/wiki/03-Backlog)
    - [Utilisateurs](https://github.com/Hellisse/SmartShade/wiki/03-Backlog#utilisateurs)
    - [User Stories](https://github.com/Hellisse/SmartShade/wiki/03-Backlog#user-stories)
