@@ -10,7 +10,7 @@ Mickael PARFONDRY | Parfondry |?
 Henri HEUNEN |hheunen| [US017](https://github.com/Hellisse/SmartShade/issues/50)
 Morgan HOLSTERS|MorganHolsters|?
 El-Ajmi MOSBAH | Mosbah-El-Ajmi | ?
-Gaëtan CRABEELS | Hellisse | (https://github.com/Hellisse/SmartShade/issues/38)
+Gaëtan CRABEELS | Hellisse |(https://github.com/Hellisse/SmartShade/issues/38)
 Oscar MISSON | MissonO |  [US05](https://github.com/Hellisse/SmartShade/issues/16)
 
 ----
