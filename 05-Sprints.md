@@ -97,3 +97,37 @@ Il se peut qu'à ce stade-ci, nous aurions besoin d'un peu plus de réunions que
 
 
 </details>
+
+
+
+
+## Sprint 3 : 
+
+### Responsable 
+
+<details>
+<summary> A. Sprint Planning Meeting (+resp) : </summary></br>
+
+
+</details>
+
+<details>
+<summary> B. Daily Scrum Meeting (+resp) : </summary></br> 
+
+
+</details>
+
+<details>
+<summary> C. Sprint Review (+resp) : </summary></br>
+
+
+
+</details>
+
+<details>
+<summary> D. Sprint Retrospective (+resp) : </summary></br>
+
+
+
+
+</details>
