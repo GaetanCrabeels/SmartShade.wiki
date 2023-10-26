@@ -26,7 +26,7 @@
    - [Gestion de données](https://github.com/Hellisse/SmartShade/wiki/04-Int%C3%A9gration#gestion-de-donn%C3%A9es)
 5. [Sprints](https://github.com/Hellisse/SmartShade/wiki/05-Sprints)
 6. [Technologies](https://github.com/Hellisse/SmartShade/wiki/06-Technologies)
-7. [Méthodologie]
+7. [Méthodologie](https://github.com/Hellisse/SmartShade/wiki/07.-Methodologie)
    - [Bonnes Pratiques]
    - [Organisation du code]
    - [Git]
