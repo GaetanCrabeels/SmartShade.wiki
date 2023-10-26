@@ -1,7 +1,7 @@
 # Table des Matières
 
 0. [Accueil](https://github.com/Hellisse/SmartShade/wiki/00-Accueil)
-   - [Présentation] (https://github.com/Hellisse/SmartShade/wiki/00-Accueil#a-membres-du-groupe)
+   - [Présentation](https://github.com/Hellisse/SmartShade/wiki/00-Accueil#smartshade--where-intelligence-meets-shades-)
    - [Membres du groupe](https://github.com/Hellisse/SmartShade/wiki/00-Accueil#a-membres-du-groupe)
    - [Lien utiles](https://github.com/Hellisse/SmartShade/wiki/00-Accueil#liens-utiles)
 1. [Client](https://github.com/Hellisse/SmartShade/wiki/01-Client)
