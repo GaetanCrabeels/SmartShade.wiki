@@ -83,3 +83,11 @@ Le succès du projet sera évalué sur la base de l'efficacité de l'automatisat
 12. **Évolutivité :** Si les utilisateurs souhaitent étendre leur système SmartShade à l'ensemble de leur maison, ils doivent prendre en compte la capacité d'évolutivité du système.
 
 En prenant en compte ces contraintes et en les gérant efficacement, un projet SmartShade peut offrir une expérience utilisateur réussie et bénéfique.
+
+
+## Maquettes 
+
+![image](https://github.com/Hellisse/SmartShade/assets/75579209/b4818935-52e2-4456-8a75-991bda51fc2e)
+![image](https://github.com/Hellisse/SmartShade/assets/75579209/92de7fc4-5937-4929-865e-02b7787fff79)
+![image](https://github.com/Hellisse/SmartShade/assets/75579209/1319bbbc-81c6-4154-853c-a7ba18bd62ab)
+
