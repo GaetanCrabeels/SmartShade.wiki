@@ -9,7 +9,7 @@ Nom | Pseudo Github | US implémentée
 Mickael PARFONDRY | Parfondry |? 
 Henri HEUNEN |hheunen| [US17](https://github.com/Hellisse/SmartShade/issues/50)
 Morgan HOLSTERS|MorganHolsters|[US09](https://github.com/Hellisse/SmartShade/issues/32)
-El-Ajmi MOSBAH | Mosbah-El-Ajmi | ?
+El-Ajmi MOSBAH | Mosbah-El-Ajmi | [US04](https://github.com/Hellisse/SmartShade/issues/12)
 Gaëtan CRABEELS | Hellisse |[US02](https://github.com/Hellisse/SmartShade/issues/38)
 Oscar MISSON | MissonO |  [US05](https://github.com/Hellisse/SmartShade/issues/16)
 
