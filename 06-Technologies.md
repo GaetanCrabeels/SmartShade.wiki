@@ -55,6 +55,8 @@ Notre autre choix était d'utiliser un Raspberry pi. Bien que les 2 supports nou
 **Soutien de la communauté des développeurs et documentation complète** : Firebase est appuyé par une communauté active de développeurs et propose une documentation complète. Cela nous aidera à résoudre les problèmes potentiels et à obtenir un soutien précieux tout au long du développement de notre projet.
 
 ### Flutter (Application mobile)
+Framework opensource créé par Google qui se base sur le langage Dart. 
+
 **Interface utilisateur riche et personnalisable** : Flutter offre une grande flexibilité dans la création d'interfaces utilisateur riches et personnalisées. Cela nous permet de concevoir des interfaces pour notre application de contrôle de volets qui répondent parfaitement à nos besoins spécifiques et offrent une expérience utilisateur fluide.
 
 **Communauté active et support de Google** : Flutter bénéficie d'une communauté de développeurs active et du soutien de Google. Cela signifie que nous aurons accès à une documentation complète, à des exemples de code et à un support en cas de problèmes.
