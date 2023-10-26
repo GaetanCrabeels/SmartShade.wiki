@@ -25,7 +25,7 @@ L'objectif principal de ce projet est d'améliorer la qualité de vie de Madame 
 
 Le projet SmartShade vise à répondre aux besoins de divers utilisateurs, mais il se concentre principalement sur trois groupes d'utilisateurs cibles :
 
-1. **Les Personnes Souffrant de Problèmes de Dos :** Ce groupe comprend des individus comme Madame Dupont, des personnes de tout âge et de tout horizon qui souffrent de problèmes de dos, qu'ils soient temporaires ou chroniques. Pour eux, SmartShade offre la possibilité de réduire la tension sur le dos en ajustant la lumière naturelle dans leur environnement, améliorant ainsi leur confort et leur bien-être général.
+1. **Les Personnes Souffrant Psychomoteur :** Ce groupe comprend des individus comme Madame Dupont, des personnes de tout âge et de tout horizon qui souffrent de problèmes psychomoteur limitant certains de leurs mouvements, qu'ils le soient temporaires ou chroniques. Pour eux, SmartShade offre la possibilité de réduire la charge physique liée à la gestion des volets en automatisant la fermeture et l'ouverture de ceux-ci , améliorant ainsi leur confort et leur bien-être général.
 
 2. **Les Parents Actifs :** Les parents occupés, comme Madame Dupont, cherchent souvent des moyens de simplifier leur vie quotidienne. SmartShade leur permet de gérer l'éclairage naturel dans leur maison d'une manière pratique et sans effort. Cela peut être particulièrement utile pour créer un environnement de sommeil apaisant pour les enfants ou pour réguler la luminosité pendant les activités familiales.
 
@@ -61,6 +61,11 @@ Il faut que l'application soit le plus simple possible, accessible même pour de
 mais pour ceux plus à l'aise, avoir des fonctionnalités avancées et programmables.
 Notre cliente possède à chat, elle voudrait que des mesures de sécurité soit faites afin que celui-ci ne court aucun danger.
 (Easy mode, advanced mode)
+
+ Réunion 2 (20 octobre, rétrospective de l'avancement du sprint 2) :
+  * Résumé : Lors de cette entrevue nous avons commencé par montrer l'avancement du projet à notre Cliente, et les modifications apportées à celui-ci.
+En second lieu nous avons discuté avec madame Dupont du coût du matériel, des différents gammes de produits possibles. Nous avons spécifiés ensemble le prix des matériaux utilisés. Et en dernier lieu nous avons fixé la date de production du produit et les prochaines dates pour les futures réunions.
+ 
 
 
 
