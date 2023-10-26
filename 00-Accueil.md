@@ -7,7 +7,7 @@ L'idée principale derrière SmartShade est de permettre aux utilisateurs de con
 Nom | Pseudo Github | US décrite | US implémentée 
 --- | ------------- | ---------- | -------------- 
 Mickael PARFONDRY | Parfondry |?| 
-Henri HEUNEN |hheunen|US023|? 
+Henri HEUNEN |hheunen|[US017](https://github.com/Hellisse/SmartShade/issues/50)|? 
 Morgan HOLSTERS|MorganHolsters|?| ?
 El-Ajmi MOSBAH | Mosbah-El-Ajmi | ?| ?
 Gaëtan CRABEELS | Hellisse | ? | ?
