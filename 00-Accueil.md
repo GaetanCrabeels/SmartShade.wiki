@@ -11,7 +11,7 @@ Henri HEUNEN |hheunen| //|[US017](https://github.com/Hellisse/SmartShade/issues/
 Morgan HOLSTERS|MorganHolsters|?| ?
 El-Ajmi MOSBAH | Mosbah-El-Ajmi | ?| ?
 Gaëtan CRABEELS | Hellisse | ? | ?
-Oscar MISSON | MissonO | [US06](https://github.com/Hellisse/SmartShade/issues/16) | ? 
+Oscar MISSON | MissonO | [US05](https://github.com/Hellisse/SmartShade/issues/16) | ? 
 
 ----
 
