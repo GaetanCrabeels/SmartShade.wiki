@@ -4,14 +4,14 @@ L'idée principale derrière SmartShade est de permettre aux utilisateurs de con
 
 ## A. Membres du groupe 
 
-Nom | Pseudo Github | US décrite | US implémentée 
---- | ------------- | ---------- | -------------- 
-Mickael PARFONDRY | Parfondry |?| 
-Henri HEUNEN |hheunen| //|[US017](https://github.com/Hellisse/SmartShade/issues/50)
-Morgan HOLSTERS|MorganHolsters|?| ?
-El-Ajmi MOSBAH | Mosbah-El-Ajmi | ?| ?
-Gaëtan CRABEELS | Hellisse | ? | ?
-Oscar MISSON | MissonO | [US05](https://github.com/Hellisse/SmartShade/issues/16) | [US05](https://github.com/Hellisse/SmartShade/issues/16)
+Nom | Pseudo Github | US implémentée 
+--- | ------------- | -------------- 
+Mickael PARFONDRY | Parfondry |? 
+Henri HEUNEN |hheunen| [US017](https://github.com/Hellisse/SmartShade/issues/50)
+Morgan HOLSTERS|MorganHolsters|?
+El-Ajmi MOSBAH | Mosbah-El-Ajmi | ?
+Gaëtan CRABEELS | Hellisse | ? 
+Oscar MISSON | MissonO |  [US05](https://github.com/Hellisse/SmartShade/issues/16)
 
 ----
 
