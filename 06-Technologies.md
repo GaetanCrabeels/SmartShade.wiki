@@ -40,7 +40,11 @@ Notre autre choix était d'utiliser un Raspberry pi. Bien que les 2 supports nou
 
 ## Langage utilisé 
 
-* Micropython
+* C via l'IDE Arduino : 
+
+c'est le langage compatible avec la carte, il est essentiel pour son contrôle du matériel, ses performances en temps réel, son vaste écosystème de bibliothèques, sa compatibilité matérielle étendue et sa simplicité, ce qui en fait un choix idéal pour les projets électroniques nécessitant un contrôle matériel direct et une réactivité immédiate.
+* Le langage microPython avait été imaginé pour le contrôle mais il n'est pas compatible avec la carte Arduino sélectionnée.
+
 ### Firebase (NodeJs + DB)
 **Facilité de mise en route** : En utilisant Firebase, nous bénéficierons d'une courbe d'apprentissage modérée, ce qui nous permettra de commencer notre projet plus rapidement. Les outils prêts à l'emploi de Firebase nous éviteront de devoir créer des solutions personnalisées dès le début, accélérant ainsi notre démarrage.
 
