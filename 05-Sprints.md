@@ -108,14 +108,39 @@ Il se peut qu'à ce stade-ci, nous aurions besoin d'un peu plus de réunions que
 <details>
 <summary> A. Sprint Planning Meeting (+resp) : </summary></br>
 
-* Us 2 : requêtes api (météo), 7/10
-* Us 
+Organisation du sprint de 3 semaines : 
+Retard à rattraper, les pièces arduino sont arrivées, il faut commencer leur prise en main.
+Les Us perso sont lancées.
+
+Organisation et poids des Us du sprint : 
+(poids sur 10, 1 = us rapide, 10 = us longue)
+* Us 1 : fermeture volets, 4
+* Us 2 : requêtes api (météo), 6
+* Us 3 : infos volets, 3
+* Us 4 : fermeture auto si lumière, 6
+* Us 5 : fermeture auto si temp, 7
+* Us 12 : désactivation fermeture auto lumière, 4
+* Us 17 : création pièces, 6
+
+Vélocité = 36
+
+Choix de l'organisation du Github : fonctionnement avec la branch master et une branch dev et une branch par us
+Pour les us perso : convention = nom de celui qui la réalise
+Pour les autres us = US-xx
+Une fois que la version est stable, push sur dev puis master.
 
 
 </details>
 
 <details>
 <summary> B. Daily Scrum Meeting (+resp) : </summary></br> 
+
+* But du sprint : finir les Us
+* Chacun travaille de son côté
+* Avancement personnel
+* Discussion sur l'achat du Servo-moteur et impression du boitier
+* Choix : modification du frontend sur master
+* Pas de réunion le 1 novembre
 
 
 </details>
