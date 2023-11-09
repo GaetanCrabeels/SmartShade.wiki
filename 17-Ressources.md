@@ -12,3 +12,7 @@
 
 ## Database
 * [Firestore documentation](https://firebase.google.com/docs/firestore?hl=fr&authuser=0)
+
+
+## Arduino
+* [WiFi configuration documentation](https://github.com/esp8266/Arduino/tree/master/libraries/ESP8266WiFi)
