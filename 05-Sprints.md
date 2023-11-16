@@ -148,6 +148,10 @@ Une fois que la version est stable, push sur dev puis master.
 <details>
 <summary> C. Sprint Review (+resp) : </summary></br>
 
+* Comment s'est passé la démo : nous sommes en retard sur le sprint. Il nous faut plus de fonctionnalités en front.
+* Les attentes du client sont elles validées  : Non, il y a un retard
+* Quel est l'impact sur la suite du projet : Nous devons revoir nos objectifs à la baisse et nous focaliser sur certaines us.
+
 
 
 </details>
@@ -155,7 +159,9 @@ Une fois que la version est stable, push sur dev puis master.
 <details>
 <summary> D. Sprint Retrospective (+resp) : </summary></br>
 
-
+Il y a eu un manque de communication durant ce sprint. 
+Nous devons plus communiquer sur ce que chacun fait. Et se focaliser sur les us.
+La présence aux réunions doit être constante.
 
 
 </details>
