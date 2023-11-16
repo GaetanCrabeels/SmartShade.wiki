@@ -180,15 +180,14 @@ Les Us perso en phase finale pour la plupart des membres.
 
 Organisation et poids des Us du sprint : 
 (poids sur 10, 1 = us rapide, 10 = us longue)
-* Us  15:  8
-* Us  11: 5 
-* Us  : 
-* Us  : 
-* Us  : 
-* Us  : 
-* Us  : 
+* Us 3 : 3
+* Us 11 : 5 
+* Us 10 : 4 
+* Us 13 : 7 
+* Us 14 : 7   
+* Us 21 : 7
 
-Vélocité = 
+Vélocité = 33
 
 </details>
 
