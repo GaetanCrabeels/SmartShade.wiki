@@ -174,6 +174,21 @@ La présence aux réunions doit être constante.
 <details>
 <summary> A. Sprint Planning Meeting (+resp) : </summary></br>
 
+Organisation du sprint de 2 semaines : 
+Retard à rattraper, moteurs commandé et arrivé, préparation pour les test moteurs sur le store. 
+Les Us perso en phase finale pour la plupart des membres.
+
+Organisation et poids des Us du sprint : 
+(poids sur 10, 1 = us rapide, 10 = us longue)
+* Us  15:  8
+* Us  11: 5 
+* Us  : 
+* Us  : 
+* Us  : 
+* Us  : 
+* Us  : 
+
+Vélocité = 
 
 </details>
 
