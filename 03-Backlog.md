@@ -31,35 +31,33 @@ Il respectera le règlement lié au RGPD afin de garantir une utilisation conven
 
 * ### [US-12 En tant qu'utilisateur, je souhaite pouvoir désactiver temporairement les capteurs de luminosité pour avoir un contrôle manuel total sur l'ouverture et la fermeture des volets](https://github.com/Hellisse/SmartShade/issues/41)(US-PERSO MICKAEL PARFONDRY)
 
-* ### [US-13 En tant qu'utilisateur, je souhaite pouvoir personnaliser l'interface de l'application mobile pour accéder rapidement aux fonctionnalités les plus utilisées](https://github.com/Hellisse/SmartShade/issues/13)
+* ### [US-13 En tant qu'utilisateur, je souhaite pouvoir personnaliser l'interface de l'application mobile pour accéder rapidement aux fonctionnalités les plus utilisées](https://github.com/Hellisse/SmartShade/issues/11)
 
 * ### [US-14 En tant qu'utilisateur, je souhaite savoir la température extérieure et intérieure afin de savoir si je dois fermer mes volets pour garder de la chaleur](https://github.com/Hellisse/SmartShade/issues/17)
 
-* ### [US-15 En tant qu'utilisateur, je souhaite pouvoir contrôler les stores individuellement ou en groupe, pour une gestion efficace de l'environnement dans ma maison](https://github.com/Hellisse/SmartShade/issues/41)
+* ### [US-15 En tant qu'utilisateur, je souhaite que mes volets se ferment automatiquement lorsque la qualité de l'air extérieur est mauvaise, pour maintenir une bonne qualité de l'air intérieur.](https://github.com/Hellisse/SmartShade/issues/18)
 
-* ### [US-16En tant qu'utilisateur, je souhaite que mes volets se ferment automatiquement lorsque la qualité de l'air extérieur est mauvaise, pour maintenir une bonne qualité de l'air intérieur.](https://github.com/Hellisse/SmartShade/issues/18)
+* ### [US-16 En tant qu'utilisateur, je souhaite pouvoir créer des profils personnalisés pour chaque pièce de ma maison, définissant des paramètres spécifiques d'ouverture et de fermeture des stores en fonction de la luminosité et de la température.](https://github.com/Hellisse/SmartShade/issues/50)(US-PERSO HENRI HEUNEN)
+* ### [US-17 En tant qu'administrateur, je souhaite avoir la possibilité de mettre à jour le logiciel du système de stores à distance pour bénéficier des dernières améliorations et fonctionnalités](https://github.com/Hellisse/SmartShade/issues/33)
 
-* ### [US-17 En tant qu'utilisateur, je souhaite pouvoir créer des profils personnalisés pour chaque pièce de ma maison, définissant des paramètres spécifiques d'ouverture et de fermeture des stores en fonction de la luminosité et de la température.](https://github.com/Hellisse/SmartShade/issues/50)(US-PERSO HENRI HEUNEN)
-* ### [US-18 En tant qu'administrateur, je souhaite avoir la possibilité de mettre à jour le logiciel du système de stores à distance pour bénéficier des dernières améliorations et fonctionnalités](https://github.com/Hellisse/SmartShade/issues/33)
+* ### [US-18 En tant qu'administrateur, je souhaite pouvoir accéder à l'ordinateur contrôlant les volets afin de régler les problèmes et faire la maintenance](https://github.com/Hellisse/SmartShade/issues/21)
 
-* ### [US-19 En tant qu'administrateur, je souhaite pouvoir accéder à l'ordinateur contrôlant les volets afin de régler les problèmes et faire la maintenance](https://github.com/Hellisse/SmartShade/issues/21)
+* ### [US-19 En tant qu'utilisateur, je souhaite recevoir des notifications sur mon smartphone lorsque mes volets rencontrent un problème de fonctionnement](https://github.com/Hellisse/SmartShade/issues/24)
 
-* ### [US-20 En tant qu'utilisateur, je souhaite recevoir des notifications sur mon smartphone lorsque mes volets rencontrent un problème de fonctionnement](https://github.com/Hellisse/SmartShade/issues/24)
+* ### [US-20 En tant qu'utilisateur, je souhaite pouvoir partager l'accès à la gestion des volets avec d'autres utilisateurs autorisés (ex : membres de ma famille, colocataires)](https://github.com/Hellisse/SmartShade/issues/23)
 
-* ### [US-21 En tant qu'utilisateur, je souhaite pouvoir partager l'accès à la gestion des volets avec d'autres utilisateurs autorisés (ex : membres de ma famille, colocataires)](https://github.com/Hellisse/SmartShade/issues/23)
+* ### [US-21 En tant qu'utilisateur, je souhaite connaître le taux de luminosité moyen de ma fenêtre afin de pouvoir régler l'ouverture/fermeture automatique des volets](https://github.com/Hellisse/SmartShade/issues/22)
 
-* ### [US-22 En tant qu'utilisateur, je souhaite connaître le taux de luminosité moyen de ma fenêtre afin de pouvoir régler l'ouverture/fermeture automatique des volets](https://github.com/Hellisse/SmartShade/issues/22)
-
-* ### [US-23 En tant qu'utilisateur, je souhaite pouvoir créer des profils personnalisés pour chaque pièce de ma maison, définissant des paramètres spécifiques d'ouverture et de fermeture des stores en fonction de la luminosité et de la température](https://github.com/Hellisse/SmartShade/issues/50)
+* ### [US-22 En tant qu'utilisateur, je souhaite pouvoir créer des profils personnalisés pour chaque pièce de ma maison, définissant des paramètres spécifiques d'ouverture et de fermeture des stores en fonction de la luminosité et de la température](https://github.com/Hellisse/SmartShade/issues/40)
 
 
-* ### [US-24 En tant qu'utilisateur, je souhaite pouvoir recevoir des rapports périodiques sur l'utilisation et les économies d'énergie réalisées grâce au système de stores intelligents.](https://github.com/Hellisse/SmartShade/issues/35)
+* ### [US-23 En tant qu'utilisateur, je souhaite pouvoir recevoir des rapports périodiques sur l'utilisation et les économies d'énergie réalisées grâce au système de stores intelligents.](https://github.com/Hellisse/SmartShade/issues/35)
 
-* ### [US-25  En tant qu'utilisateur, je souhaite recevoir des recommandations intelligentes de réglages basées sur les données historiques d'utilisation et les prévisions météorologiques.](https://github.com/Hellisse/SmartShade/issues/39)
+* ### [US-24  En tant qu'utilisateur, je souhaite recevoir des recommandations intelligentes de réglages basées sur les données historiques d'utilisation et les prévisions météorologiques.](https://github.com/Hellisse/SmartShade/issues/39)
 
-* ### [US-26 En tant qu'utilisateur, je souhaite pouvoir interagir avec d'autres dispositifs connectés de ma maison (ex : thermostat, éclairage) pour créer des scénarios d'automatisation avancés.](https://github.com/Hellisse/SmartShade/issues/34)
+* ### [US-25 En tant qu'utilisateur, je souhaite pouvoir interagir avec d'autres dispositifs connectés de ma maison (ex : thermostat, éclairage) pour créer des scénarios d'automatisation avancés.](https://github.com/Hellisse/SmartShade/issues/34)
 
-* ### [US-27 En tant qu'utilisateur, je souhaite pouvoir intégrer mes volets à mon système de maison connectée (ex : Google Home, Amazon Alexa) pour les contrôler par la voix.](https://github.com/Hellisse/SmartShade/issues/44)
+* ### [US-26 En tant qu'utilisateur, je souhaite pouvoir intégrer mes volets à mon système de maison connectée (ex : Google Home, Amazon Alexa) pour les contrôler par la voix.](https://github.com/Hellisse/SmartShade/issues/44)
 
 
 
