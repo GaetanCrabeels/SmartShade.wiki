@@ -48,9 +48,6 @@ Il respectera le règlement lié au RGPD afin de garantir une utilisation conven
 
 * ### [US-21 En tant qu'utilisateur, je souhaite connaître le taux de luminosité moyen de ma fenêtre afin de pouvoir régler l'ouverture/fermeture automatique des volets](https://github.com/Hellisse/SmartShade/issues/22)
 
-* ### [US-22 En tant qu'utilisateur, je souhaite pouvoir créer des profils personnalisés pour chaque pièce de ma maison, définissant des paramètres spécifiques d'ouverture et de fermeture des stores en fonction de la luminosité et de la température](https://github.com/Hellisse/SmartShade/issues/40)
-
-
 * ### [US-23 En tant qu'utilisateur, je souhaite pouvoir recevoir des rapports périodiques sur l'utilisation et les économies d'énergie réalisées grâce au système de stores intelligents.](https://github.com/Hellisse/SmartShade/issues/35)
 
 * ### [US-24  En tant qu'utilisateur, je souhaite recevoir des recommandations intelligentes de réglages basées sur les données historiques d'utilisation et les prévisions météorologiques.](https://github.com/Hellisse/SmartShade/issues/39)
