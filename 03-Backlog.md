@@ -11,7 +11,7 @@ Il respectera le règlement lié au RGPD afin de garantir une utilisation conven
 ## User Stories
 
 
-* ### [US-1 En tant qu'utilisateur, je souhaite pouvoir fermer mes volets via l'application afin de diminuer la luminosité dans ma maison quand je suis absent](https://github.com/Hellisse/SmartShade/issues/11)
+* ### [US-1 En tant qu'utilisateur, je souhaite pouvoir fermer mes volets via l'application afin de diminuer la luminosité dans ma maison quand je suis absent](https://github.com/Hellisse/SmartShade/issues/45)
 
 * ### [US-2 En tant qu'utilisateur, je souhaite avoir la possibilité de connecter mon système de stores intelligents à des stations météorologiques locales pour obtenir des informations précises sur les conditions extérieures](https://github.com/Hellisse/SmartShade/issues/38)(US-PERSO CRABEELS GAËTAN)
 
@@ -31,7 +31,7 @@ Il respectera le règlement lié au RGPD afin de garantir une utilisation conven
 
 * ### [US-12 En tant qu'utilisateur, je souhaite pouvoir désactiver temporairement les capteurs de luminosité pour avoir un contrôle manuel total sur l'ouverture et la fermeture des volets](https://github.com/Hellisse/SmartShade/issues/41)(US-PERSO MICKAEL PARFONDRY)
 
-* ### [US-13 En tant qu'utilisateur, je souhaite pouvoir personnaliser l'interface de l'application mobile pour accéder rapidement aux fonctionnalités les plus utilisées](https://github.com/Hellisse/SmartShade/issues/45)
+* ### [US-13 En tant qu'utilisateur, je souhaite pouvoir personnaliser l'interface de l'application mobile pour accéder rapidement aux fonctionnalités les plus utilisées](https://github.com/Hellisse/SmartShade/issues/13)
 
 * ### [US-14 En tant qu'utilisateur, je souhaite savoir la température extérieure et intérieure afin de savoir si je dois fermer mes volets pour garder de la chaleur](https://github.com/Hellisse/SmartShade/issues/17)
 
