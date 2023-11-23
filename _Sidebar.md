@@ -44,7 +44,7 @@
 10. [Sécurité]
 11. [Devops]
 12. [GDPR]
-13. [RSE]
+13. [RSE](https://github.com/Hellisse/SmartShade/wiki/13.-RSE)
 14. [À mettre en avant]
 15. [Manuel d'installation]
 16. [Ressources](https://github.com/Hellisse/SmartShade/wiki/17-Ressources)
