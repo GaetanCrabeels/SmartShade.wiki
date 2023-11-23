@@ -195,6 +195,12 @@ Vélocité = 33
 <summary> B. Daily Scrum Meeting (+resp) : </summary></br> 
 
 
+* But du sprint : finir les Us persos pour les personnes concernés ainsi que finir une nouvelle série d'US déterminé lors du meeting.
+* Régler le problème de connexion wifi de la carte arduino.
+* Base de données configuré 
+* Achat des servomoteurs et testing.
+* Actualisation du Wiki github 
+
 </details>
 
 <details>
