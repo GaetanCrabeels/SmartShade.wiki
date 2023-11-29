@@ -169,7 +169,7 @@ La présence aux réunions doit être constante.
 
 ### Sprint 4
 
-### Responsable 
+### Responsable Mickael Parfondry 
 
 <details>
 <summary> A. Sprint Planning Meeting (+resp) : </summary></br>
@@ -206,7 +206,9 @@ Vélocité = 33
 <details>
 <summary> C. Sprint Review (+resp) : </summary></br>
 
-
+* Comment s'est passé la démo : Nous sommes en retard sur le sprint. Beaucoup d'absent démo compliqué car toutes les US ne sont pas encore mergé.
+* Les attentes du client sont elles validées  : Une partie des fonctionnalités sont up mais il manque encore certaines fonctionnalités importantes.
+* Quel est l'impact sur la suite du projet : Nous n'aurons probablement pas le temps de faire l'entiereté des US prévus mais on aura quand meme un projet fonctionnel et interresants.
 
 </details>
 
