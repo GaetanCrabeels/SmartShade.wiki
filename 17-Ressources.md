@@ -12,6 +12,7 @@
 
 ## Database
 * [Firestore documentation](https://firebase.google.com/docs/firestore?hl=fr&authuser=0)
+* [Firebase Security Rules](https://firebase.google.com/docs/rules?hl=fr)
 
 
 ## Arduino
