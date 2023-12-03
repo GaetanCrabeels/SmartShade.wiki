@@ -20,4 +20,5 @@
 * [Temperature sensor and WiFi connecting](https://datasciencetoday.net/index.php/fr/tutoriels/156-controle-de-temperature-et-d-humidite-via-wifi-tuto-1)
 
 ## GDPR 
+* [EUR-Lex](https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX%3A32016R0679)
 * [What is GDPR, the EU's new data protection law ?](https://gdpr.eu/what-is-gdpr/?cn-reloaded=1)
