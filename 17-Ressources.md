@@ -18,3 +18,6 @@
 * [WiFi configuration documentation](https://github.com/esp8266/Arduino/tree/master/libraries/ESP8266WiFi)
 * [WiFi card installation](https://www.youtube.com/watch?v=dKFcEDy2q5M)
 * [Temperature sensor and WiFi connecting](https://datasciencetoday.net/index.php/fr/tutoriels/156-controle-de-temperature-et-d-humidite-via-wifi-tuto-1)
+
+## GDPR 
+* [What is GDPR, the EU's new data protection law ?](https://gdpr.eu/what-is-gdpr/?cn-reloaded=1)
