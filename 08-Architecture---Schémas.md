@@ -15,9 +15,45 @@
 Nous utilisons firebase comme base de données, une db NoSQL créée par Google. C'est une structure de données JSON. Elles sont organisées avec des nœuds qui chacun représente une collection de données. 
 Pour avoir des relations entre nos différentes données nous utilisons des références d'autres données.
 
--houses
-    -  house_id_1
-        - house_temperature : int
+
+Voici l'architecture avec les 5 collections : 
+
+- houses
+  - house_id_1
+    - house_name : string
+    - house_temperature : int
+    - shutter_temperature_delta : int
+  - ...
+
+- profiles
+  - profile_id_1
+    - profile_selection : bool
+    - profile_name : string
+  - ...
+
+- rooms 
+  - roomd_id_1
+    - room_name : string
+    - shutters_open : bool
+  - ...
+
+- shutters
+  - shutter_id_1
+    - house_id : string
+    - room_id : string
+    - shutter_mov : bool
+    - shutter_name : string
+    - shutter_open : bool
+    - shutter_room_validation : bool
+  - ...
+
+- users
+  - user_id_1
+    - user_email : string
+    - user_name : string
+    - houses : 
+      - house_id_1 : bool
+  - ...
 
 
 
