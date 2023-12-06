@@ -42,7 +42,7 @@
    - [Tests End2End]
    - [Bilan]
 10. [Sécurité]
-11. [Devops]
+11. [Déploiement et Devops](https://github.com/Hellisse/SmartShade/wiki/12-D%C3%A9ploiement-et-Devops)
 12. [GDPR](https://github.com/Hellisse/SmartShade/wiki/13-GDPR)
 13. [RSE](https://github.com/Hellisse/SmartShade/wiki/13.-RSE)
 14. [À mettre en avant]
