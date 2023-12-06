@@ -57,8 +57,27 @@ Voici l'architecture avec les 5 collections :
     accountCreated : date
   - ...
 
+## API
 
+Nous utilisons une API externe pour notre application, l'API d'Agromet qui nous permet de récupérer gratuitement les données météo de la station météorologique la plus proche des utilistaeurs.
 
+Nous faisons des requêtes ressemblant à cela : `https://agromet.be/fr/agromet/api/v3/get_pameseb_hourly/tsa/18/2023-11-26/2023-11-26/`
+
+De plus, nous avons une API pour la communication entre notre application flutter et la base de données Firebase.
+
+Nous réalisons des requêtes Get, Delete, Post et Put. Voici un exemple de requête dans l'application : 
+
+`DocumentReference houseRef = await db.collection("houses").add({
+                  'house_name': 'My House',
+                  'house_temperature': 20,
+                  'shutter_temperature_delta_bool': false,
+                  'shutter_temperature_delta': 2,
+                });`
+
+Les requêtes sont aussi réalisées depuis l'arduino sous cette forme : 
+
+`shutterDelta = jsonDocument["fields"]["shutter_temperature_delta_bool"]["booleanValue"];
+      Serial.println(String(jsonDocument["fields"]["shutter_temperature_delta_bool"]["booleanValue"]));`
 
 
 
