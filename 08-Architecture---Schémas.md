@@ -19,7 +19,7 @@ Pour avoir des relations entre nos différentes données nous utilisons des réf
 Voici l'architecture avec les 5 collections : 
 
 - houses
-  - house_id_1
+  - house_id
     - house_name : string
     - house_temperature : int
     - shutter_temperature_delta : int
@@ -48,11 +48,13 @@ Voici l'architecture avec les 5 collections :
   - ...
 
 - users
-  - user_id_1
-    - user_email : string
-    - user_name : string
-    - houses : 
-      - house_id_1 : bool
+  - user_id
+    - email : string
+    - fullName : string
+    - houseId : string
+    - Password : string
+    - salt : string
+    accountCreated : date
   - ...
 
 
