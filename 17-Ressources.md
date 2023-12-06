@@ -5,6 +5,7 @@
 
 ## Flutter 
 * [FLutter documentation](https://docs.flutter.dev/)
+* [Stackoverflow | How can I get the current date (w/o hour and minutes)?](https://stackoverflow.com/questions/34910686/how-can-i-get-the-current-date-w-o-hour-and-minutes)
 
 
 ## API
@@ -19,6 +20,9 @@
 * [WiFi configuration documentation](https://github.com/esp8266/Arduino/tree/master/libraries/ESP8266WiFi)
 * [WiFi card installation](https://www.youtube.com/watch?v=dKFcEDy2q5M)
 * [Temperature sensor and WiFi connecting](https://datasciencetoday.net/index.php/fr/tutoriels/156-controle-de-temperature-et-d-humidite-via-wifi-tuto-1)
+
+## Testing
+* [FlutterFire testing](https://firebase.flutter.dev/docs/testing/testing/)
 
 ## GDPR 
 * [EUR-Lex](https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX%3A32016R0679)
