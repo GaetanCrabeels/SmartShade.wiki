@@ -31,7 +31,7 @@
    - [Organisation du code](https://github.com/Hellisse/SmartShade/wiki/07.-Methodologie#Organisation-du-code)
    - [Git](https://github.com/Hellisse/SmartShade/wiki/07.-Methodologie#git)
 8. [Architecture Schémas](https://github.com/Hellisse/SmartShade/wiki/08-Architecture---Sch%C3%A9mas)
-   - [Structure de l'application]
+   - [Structure de l'application](https://github.com/Hellisse/SmartShade/wiki/08-Architecture---Sch%C3%A9mas#structure-de-lapplication)
    - [DB](https://github.com/Hellisse/SmartShade/wiki/08-Architecture---Sch%C3%A9mas#structure-de-la-base-de-donn%C3%A9es-)
    - [API](https://github.com/Hellisse/SmartShade/wiki/08-Architecture---Sch%C3%A9mas#api)
    - [Fonctionnement]
