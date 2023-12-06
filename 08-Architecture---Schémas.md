@@ -2,6 +2,49 @@
 
 ##  Structure de l'application
 
+L'application se compose de 5 pages différentes. Elles sont reliées par un bar de navigation inférieure avec les 5 boutons redirigeant vers la bonne page.
+
+<details><summary>Home page</summary>
+
+<br>
+
+![image](https://github.com/Hellisse/SmartShade/assets/75579209/c5ca2533-a428-4a16-9945-4e49fb1deaa3)
+
+</details>
+
+<details><summary>Shutter list</summary>
+
+<br>
+
+![image](https://github.com/Hellisse/SmartShade/assets/75579209/d012ba06-05a8-478b-bc2e-074f45626819)
+
+</details>
+
+<details><summary>User Page</summary>
+
+<br>
+
+![image](https://github.com/Hellisse/SmartShade/assets/75579209/745faeb9-ebe9-48c5-92c0-53e1b097c55b)
+
+</details>
+<details><summary>Parameters</summary>
+
+<br>
+
+![image](https://github.com/Hellisse/SmartShade/assets/75579209/0c22f8a2-3f7e-4a05-bab2-a7f198b71982)
+
+</details>
+<details><summary>Graphics</summary>
+
+<br>
+
+![image](https://github.com/Hellisse/SmartShade/assets/75579209/3bd3cf98-c00d-4d45-b0be-de5a69580981)
+
+</details>
+
+En plus de cela, si l'utilisateur n'est pas connecté, il est redirigé vers une page de connexion ou de création de compte.
+
+
 ## Schémas utiles : 
 
 ### Schéma physique et logique:
