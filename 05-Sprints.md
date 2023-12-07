@@ -167,7 +167,7 @@ La présence aux réunions doit être constante.
 </details>
 
 
-### Sprint 4
+## Sprint 4 :
 
 ### Responsable Mickael Parfondry 
 
@@ -217,6 +217,46 @@ Vélocité = 33
 
 Souvent des membres absents que ce soit au cours ou lors de nos réunion (samedi et mercredi). Discussion pour améliorer ce point. 
 Avancements en dessous de ce qui était prévu surtout au niveau des US, par contre bon avancements sur la partie arduino et moteurs pour le prototype.
+
+
+</details>
+
+## Sprint 5 :
+
+### Responsable El-Ajmi Mosbah 
+
+<details>
+<summary> A. Sprint Planning Meeting (+resp) : </summary></br>
+
+Organisation du sprint de 2 semaines : 
+* Retard à rattraper
+* réception des nouveaux moteurs
+* Régler les derniers problèmes du prototype.
+* Actualiser le wiki (partie architecture, GDPR, RSE)
+* Travailler sur le diagramme de flux
+
+
+</details>
+
+<details>
+<summary> B. Daily Scrum Meeting (+resp) : </summary></br> 
+
+
+* But du sprint : finir les Us persos pour les personnes concernés.
+* Compléter la partie "architécture" du wiki
+* Finir les diagrammes de flux et les faire valider par M. Schalkwijk
+* Finir le prototype/MVP
+
+</details>
+
+<details>
+<summary> C. Sprint Review (+resp) : </summary></br>
+
+
+</details>
+
+<details>
+<summary> D. Sprint Retrospective (+resp) : </summary></br>
 
 
 </details>
