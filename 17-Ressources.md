@@ -23,6 +23,7 @@
 
 ## Testing
 * [FlutterFire testing](https://firebase.flutter.dev/docs/testing/testing/)
+* [Mock dependencies using Mockito](https://docs.flutter.dev/cookbook/testing/unit/mocking)
 
 ## GDPR 
 * [EUR-Lex](https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX%3A32016R0679)
