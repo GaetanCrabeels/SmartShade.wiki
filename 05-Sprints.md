@@ -252,11 +252,19 @@ Organisation du sprint de 2 semaines :
 <details>
 <summary> C. Sprint Review (+resp) : </summary></br>
 
+Toujours un peu de retard.
+Prototype en théorie fonctionnelle. 
+Il faut Un prototype plus présentable.
+Rajouter les autres fonctionnalités prévus (luminosité, etc..) 
+Remplir les fichiers de suivis pour mercredi 13 (completer les deux onglets).
+Il faut terminer le wiki.
+Envoyer les vidéos des us persos pour certains.
 
 </details>
 
 <details>
 <summary> D. Sprint Retrospective (+resp) : </summary></br>
 
+On a bien avancé dans le coté connexion et d'inscription, les liens entre l'appli et firebase sont meilleurs (liens entre un user et sa maison). le prototype prend bien forme. Malheureusement il y a encore des absences lors des réunions. Oscar s'est occupé des données sensibles en les sécurisant via le hashage.
 
 </details>
