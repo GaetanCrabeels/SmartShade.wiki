@@ -215,7 +215,8 @@ Vélocité = 33
 <details>
 <summary> D. Sprint Retrospective (+resp) : </summary></br>
 
-
+Souvent des membres absents que ce soit au cours ou lors de nos réunion (samedi et mercredi). Discussion pour améliorer ce point. 
+Avancements en dessous de ce qui était prévu surtout au niveau des US, par contre bon avancements sur la partie arduino et moteurs pour le prototype.
 
 
 </details>
