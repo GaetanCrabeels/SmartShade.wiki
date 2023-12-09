@@ -12,10 +12,20 @@ On peut changer la version du code ainsi que la version du nom en fonction des d
 
 ## Devops
 
-Nous avons appliqué plusieurs principes DevOps durant ce projet. Le principe que nous avons le plus mis en pratique est bien sur la collaboration entre nous et avec le client.
+Nous avons intégré plusieurs principes DevOps tout au long de ce projet, avec un accent particulier sur la collaboration, aussi bien au sein de notre équipe qu'avec notre client.
 
-Pour l'intégration continue nous avons travaillé avec différentes branches ainsi qu'une branche `dev` nous permettant d'avoir un environnement commun. De plus nous avons fait un suivi des mise a jour du code afin de toujours essayer de travailler sur la dernière version fonctionnelle du code.
+### Intégration Continue (CI) : 
 
-Pour le déploiement continu nous avons la branch `master` qui nous sert a avoir une version stable mais l'application n'étant pas encore déployée, elle n'est pas utilisée. Une fois l'application déployée et si celle-ci doit avoir des mises a jour, cette branche sera la branche mise à jour seulement quand on est sûr d'avoir une version stable.
+En ce qui concerne l'intégration continue, nous avons adopté une approche utilisant différentes branches, notamment une branche dev qui assure un environnement commun pour le développement. Nous avons également mis en place un suivi des mises à jour du code afin de garantir que nous travaillons toujours sur la version la plus récente et fonctionnelle.
+### Déploiement Continu (CD) : 
 
-Nous avons aussi travaillé avec Git, nous permettant d'avoir un versioning de notre code et revenir en arrière en cas de soucis.
+Pour ce qui est du déploiement continu, bien que la branche master soit dédiée à une version stable, elle n'est pas actuellement utilisée, car l'application n'a pas encore été déployée. Lorsque l'application sera déployée et nécessitera des mises à jour, la branche master sera réservée aux versions stables, et les mises à jour seront effectuées uniquement lorsque nous aurons une certitude quant à la stabilité de la nouvelle version.
+
+Par ailleurs, l'utilisation de Git a été fondamentale dans notre approche, offrant un système de versioning pour notre code et la possibilité de revenir à des états antérieurs en cas de problèmes.
+
+ ### Collaboration et Communication :
+
+
+Dans le contexte de l'application SmartShade, la collaboration et la communication entre les membres de l'équipe sont optimisées grâce à l'utilisation synergique de GitHub Projects et Discord. GitHub Projects offre une plateforme de gestion des tâches intégrée, permettant à l'équipe de planifier, suivre et organiser les différentes phases du développement. Les fonctionnalités de tableau Kanban de GitHub Projects facilitent la visualisation des tâches, leur progression, et la répartition des responsabilités au sein de l'équipe. 
+
+Parallèlement, Discord sert de plateforme de communication en temps réel, offrant des canaux dédiés pour les différentes équipes ou aspects du projet. Les fonctionnalités de chat vocal et écrit dans Discord permettent des échanges rapides et informels, favorisant ainsi la communication instantanée. Les réunions virtuelles sont simplifiées grâce aux canaux vocaux dédiés, permettant des discussions plus approfondies et des résolutions rapides de problèmes.
