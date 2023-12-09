@@ -12,27 +12,27 @@ Bien sûr, voici le texte complété avec les idées supplémentaires :
 
 ### Base de données Firebase :
 
-* Règles de sécurité Firebase :
+* **Règles de sécurité Firebase :**
 
   * Risque : L'accès non autorisé à la base de données.
   * Contre-mesure : Mise en place de règles d'accès aux données de l'application.
 
-* Sécurité des données :
+* **Sécurité des données :**
 
   * Risque : Risque de fuite d'informations sensibles.
   * Contre-mesure : Les données sensibles telles que le mot de passe sont hashées, et les utilisateurs n'ont accès qu'à certaines données.
 
-* Chiffrement des données en transit :
+* **Chiffrement des données en transit :**
 
   * Risque : Intercepter les communications entre l'application et Firebase.
   * Contre-mesure : Utilisation d'HTTPS.
 
-* Gestion des erreurs :
+* **Gestion des erreurs :**
 
   * Risque : Révéler des informations sensibles dans les messages d'erreur.
   * Contre-mesure : Les messages d'erreurs sont personnalisés afin de n'afficher que les informations nécessaires et non sensibles.
 
-* Attaques par déni de service (DDoS) :
+* **Attaques par déni de service (DDoS) :**
 
   * Risque : Des attaquants pourraient tenter de rendre le serveur indisponible.
   * Contre-mesure : Aucune actuellement en plus que celles déjà implémentées par Firebase.
