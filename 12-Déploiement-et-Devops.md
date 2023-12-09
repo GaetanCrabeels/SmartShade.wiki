@@ -12,7 +12,7 @@ On peut changer la version du code ainsi que la version du nom en fonction des d
 
 ## Devops
 
-Nous avons appliqué plusieurs principes DevOps durant ce projet. Le principe que nous avons le plus mit en pratique est bien sur la collaboration entre nous et avec le client.
+Nous avons appliqué plusieurs principes DevOps durant ce projet. Le principe que nous avons le plus mis en pratique est bien sur la collaboration entre nous et avec le client.
 
 Pour l'intégration continue nous avons travaillé avec différentes branches ainsi qu'une branche `dev` nous permettant d'avoir un environnement commun. De plus nous avons fait un suivi des mise a jour du code afin de toujours essayer de travailler sur la dernière version fonctionnelle du code.
 
