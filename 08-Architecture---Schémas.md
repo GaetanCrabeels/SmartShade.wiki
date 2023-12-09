@@ -50,8 +50,7 @@ En plus de cela, si l'utilisateur n'est pas connecté, il est redirigé vers une
 ### Schéma physique et logique:
 ![Diagramme vierge](https://github.com/Hellisse/SmartShade/assets/92713802/42c6d60f-6b68-4a19-92c5-6b1bc6342b4e)
 ### Diagramme de flux :
-![Diagramme de flux](https://github.com/Hellisse/SmartShade/assets/92713802/fd49fb22-9e3e-45e2-9a60-dd4dd4486e8f)
-
+![Diagramme de flux]!(https://github.com/Hellisse/SmartShade/assets/92713802/3f603065-8d41-4fc3-b007-8109da32d189)
 
 ## Structure de la base de données : 
 
