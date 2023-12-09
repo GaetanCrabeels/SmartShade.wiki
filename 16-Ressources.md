@@ -6,7 +6,8 @@
 ## Flutter 
 * [FLutter documentation](https://docs.flutter.dev/)
 * [Stackoverflow | How can I get the current date (w/o hour and minutes)?](https://stackoverflow.com/questions/34910686/how-can-i-get-the-current-date-w-o-hour-and-minutes)
-
+* [Gallery](https://gallery.flutter.dev/#/)
+* [TimePicker](https://api.flutter.dev/flutter/material/showTimePicker.html)
 
 ## API
 * [API meteo](https://agromet.be/fr/docu/utilisation-de-lapi/)
