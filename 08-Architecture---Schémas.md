@@ -102,7 +102,7 @@ Voici l'architecture avec les 5 collections :
 
 ## API
 
-Nous utilisons une API externe pour notre application, l'API d'Agromet qui nous permet de récupérer gratuitement les données météo de la station météorologique la plus proche des utilistaeurs.
+Nous utilisons une API externe pour notre application, l'API d'Agromet qui nous permet de récupérer gratuitement les données météo de la station météorologique la plus proche des utilisateurs.
 
 Nous faisons des requêtes ressemblant à cela : `https://agromet.be/fr/agromet/api/v3/get_pameseb_hourly/tsa/18/2023-11-26/2023-11-26/`
 
