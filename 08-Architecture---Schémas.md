@@ -119,9 +119,9 @@ Nous réalisons des requêtes Get, Delete, Post et Put. Voici un exemple de requ
 
 Les requêtes sont aussi réalisées depuis l'arduino sous cette forme : 
 
-Firebase.Firestore.createDocument(&fbdo, FIREBASE_PROJECT_ID, "", documentPath.c_str(), content.raw())
+`Firebase.Firestore.createDocument(&fbdo, FIREBASE_PROJECT_ID, "", documentPath.c_str(), content.raw())`
 
-Où le Path ressemble à ça : sensor_data/sensord_id_1/date_actuelle/heure_actuelle
+Où le Path ressemble à ça : `sensor_data/sensord_id_1/date_actuelle/heure_actuelle`
 
 
 
