@@ -23,3 +23,5 @@ Avant de collecter les données de localisation, le consentement de l'utilisateu
 Pour le reste des données, il est prévu de demander une confirmation supplémentaire et de créer une page "Politique de confidentialité" dans les paramètres instruisant sur l'utilisation de ces données et donnant toutes les informations de rétraction ou modification.
 
 En plus de cela, nous stockons les données sur une base de données firebase de Google, celles-ci sont reconnues comme étant fiables et sécurisées si elle sont bien utilisées.
+
+Lien vers notre politique de confidentialité : [Politique de confidentialité](https://www.iubenda.com/privacy-policy/50669483)
