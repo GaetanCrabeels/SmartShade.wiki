@@ -125,4 +125,35 @@ Où le Path ressemble à ça : `sensor_data/sensord_id_1/date_actuelle/heure_act
 
 
 
-> 
+# Fonctionnement
+
+L'application SmartShade fonctionne en orchestrant des échanges entre différents composants, notamment l'API Agromet pour les données météorologiques et Firestore pour la gestion des données utilisateur. Voici un aperçu du fonctionnement de ces échanges :
+
+## 1. **Capteurs et Données Locales :**
+   - Les capteurs d'humidité et de température installés dans la maison collectent des données environnementales.
+   - Ces données locales sont utilisées pour prendre des décisions automatisées, telles que le contrôle des volets en fonction des conditions climatiques internes.
+
+## 2. **API Agromet :**
+   - L'application SmartShade utilise l'API Agromet pour récupérer des données météorologiques externes.
+   - Des requêtes sont envoyées à l'API Agromet pour obtenir des informations telles que la température extérieure, les prévisions météorologiques, etc.
+
+## 3. **Intégration des Données :**
+   - Les données des capteurs locaux et celles de l'API Agromet sont intégrées pour obtenir une vision complète de l'environnement.
+   - Par exemple, la décision de fermer les volets peut dépendre de la température intérieure ainsi que des prévisions météorologiques.
+
+## 4. **Communication avec Firestore :**
+   - Les données collectées, y compris les préférences utilisateur, les scénarios d'automatisation, et les événements détectés, sont stockées dans Firestore, la base de données de Firebase.
+   - L'application communique régulièrement avec Firestore pour mettre à jour les informations et récupérer des paramètres personnalisés.
+
+## 5. **Automatisation et Contrôle :**
+   - En fonction des données intégrées, des scénarios prédéfinis et des préférences utilisateur, l'application prend des décisions automatisées sur le contrôle des volets.
+   - L'utilisateur peut également contrôler manuellement les volets à distance via l'application.
+
+## 6. **Feedback :**
+   - Les retours utilisateur, comme les changements manuels, sont également enregistrés dans Firestore pour une amélioration continue.
+
+## 7. **Sécurité et Authentification :**
+   - Les échanges de données avec Firestore sont sécurisés grâce aux mécanismes d'authentification de Firebase.
+   - Les informations sensibles, telles que les identifiants d'utilisateur et les données météorologiques, sont traitées de manière sécurisée.
+
+En résumé, SmartShade tire parti des données locales, des informations météorologiques externes via l'API Agromet, et des capacités de stockage sécurisées de Firestore pour offrir une automatisation intelligente et une expérience utilisateur optimale.
