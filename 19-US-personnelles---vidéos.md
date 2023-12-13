@@ -5,6 +5,6 @@ Lien vers l'attribution des Us perso
 ## Us personnelle Oscar Misson
 
 * Lien vers le backlog : [US 05](https://github.com/Hellisse/SmartShade/issues/16)
-* Mien vers la branch : [Branch](https://github.com/Hellisse/SmartShade/tree/Oscar)
+* Lien vers la branch : [Branch](https://github.com/Hellisse/SmartShade/tree/Oscar)
 * Lien vers les commits : [Commits](https://github.com/Hellisse/SmartShade/commits/Oscar)
 * Lien vers la vidéo : [Video](https://ephec-my.sharepoint.com/:v:/g/personal/he202016_students_ephec_be/EeG2_sail_pLr8n-p834FrwBlsjEF1UilS_YqlCAUs4q6A?e=gVxWby&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D)
