@@ -4,13 +4,6 @@
 
 ### Base de données Firebase :
 
-
-# Sécurité
-
-## Analyse de sécurité
-
-### Base de données Firebase :
-
 * **Règles de sécurité Firebase :**
 
   * Risque : L'accès non autorisé à la base de données.
