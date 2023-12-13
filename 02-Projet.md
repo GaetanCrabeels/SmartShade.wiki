@@ -1,11 +1,11 @@
-# A. Description textuelle complète
-
 # Cahier des charges pour le Projet de Stores Intelligents
+
 ## Description et objectifs du projet
 
 Le projet vise à concevoir et développer un système de stores intelligents innovants et conviviaux, offrant un contrôle automatisé et personnalisable de l'environnement intérieur d'une maison en fonction des conditions lumineuses et thermiques. Ce système sera basé sur une technologie avancée de capteurs et sera accompagné d'une application mobile intuitive pour une utilisation simplifiée.
 
 ## Fonctionnalités Principales
+
 ### Contrôle Utilisateur
 
 * L'interface utilisateur de l'application mobile devra être intuitive et conviviale, offrant une expérience utilisateur fluide et accessible à tous les profils d'utilisateurs.
@@ -16,6 +16,7 @@ Le projet vise à concevoir et développer un système de stores intelligents in
 * Les capteurs de température devront être calibrés avec une grande précision pour garantir un ajustement adéquat du confort thermique.
 
 ### Automatisation Intelligente
+
 * Les stores devront être capables d'ajuster leur position de manière progressive et silencieuse, en prenant en compte les variations lumineuses et thermiques en temps réel.
 
 ### Programmation Horaire
@@ -23,15 +24,18 @@ Le projet vise à concevoir et développer un système de stores intelligents in
 * L'application devra permettre à l'utilisateur de créer des plages horaires personnalisées pour l'ouverture et la fermeture des stores, offrant ainsi une flexibilité d'utilisation.
 
 ### Notifications et Alertes
+
 * Le système devra envoyer des alertes en temps réel à l'utilisateur en cas de dysfonctionnement, de capteurs défectueux ou de conditions environnementales extrêmes.
 
 ### Contrôle à Distance
+
 * Le système devra garantir un accès sécurisé et crypté pour le contrôle à distance via l'application mobile, permettant ainsi à l'utilisateur de gérer les stores à partir de n'importe quel endroit.
 
 ### Rétroaction Utilisateur
+
 * L'application devra inclure un mécanisme permettant aux utilisateurs de donner des retours sur l'efficacité des réglages automatiques, afin d'améliorer continuellement les performances du système.
 
-## Valeurs ajoutées pour le client : 
+## Valeurs ajoutées pour le client
 
 1. **Confort Personnalisé :** SmartShade permet aux utilisateurs de personnaliser leur environnement en ajustant la luminosité et la température de leur domicile selon leurs préférences personnelles. Les stores intelligents s'adaptent automatiquement aux conditions extérieures pour offrir un confort optimal.
 
@@ -49,14 +53,15 @@ Le projet vise à concevoir et développer un système de stores intelligents in
 
 8. **Économies à Long Terme :** Bien que l'investissement initial puisse être plus élevé, SmartShade peut contribuer à des économies à long terme en réduisant la consommation d'énergie et en prolongeant la durée de vie des meubles et des textiles grâce à une exposition contrôlée à la lumière du soleil.
 
-
-
 ## Livrables
+
 Rapports de conception détaillés, codes sources, documentation utilisateur, fichiers d'installation, rapports de tests et données d'évaluation.
+
 ## Évaluation de la Réussite
+
 Le succès du projet sera évalué sur la base de l'efficacité de l'automatisation, de la satisfaction de l'utilisateur (mesurée par des enquêtes et des retours), de la stabilité du système et de la conformité aux spécifications.
 
-## Liste des contraintes de SmartShade : 
+## Liste des contraintes de SmartShade
 
 1. **Coût :** La conception et la mise en œuvre de stores intelligents peuvent entraîner des coûts initiaux élevés, notamment pour les capteurs, les moteurs, les microcontrôleurs et les applications mobiles. Les clients doivent être prêts à investir dans cette technologie.
 
@@ -84,10 +89,8 @@ Le succès du projet sera évalué sur la base de l'efficacité de l'automatisat
 
 En prenant en compte ces contraintes et en les gérant efficacement, un projet SmartShade peut offrir une expérience utilisateur réussie et bénéfique.
 
-
 ## Maquettes 
 
 ![image](https://github.com/Hellisse/SmartShade/assets/75579209/b4818935-52e2-4456-8a75-991bda51fc2e)
 ![image](https://github.com/Hellisse/SmartShade/assets/75579209/92de7fc4-5937-4929-865e-02b7787fff79)
 ![image](https://github.com/Hellisse/SmartShade/assets/75579209/1319bbbc-81c6-4154-853c-a7ba18bd62ab)
-
