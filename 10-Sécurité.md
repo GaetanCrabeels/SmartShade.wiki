@@ -4,7 +4,6 @@
 
 ### Base de données Firebase :
 
-Bien sûr, voici le texte complété avec les idées supplémentaires :
 
 # Sécurité
 
