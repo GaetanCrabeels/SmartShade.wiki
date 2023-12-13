@@ -36,7 +36,7 @@
    - [API](https://github.com/Hellisse/SmartShade/wiki/08-Architecture---Sch%C3%A9mas#api)
    - [Fonctionnement](https://github.com/Hellisse/SmartShade/wiki/08-Architecture---Sch%C3%A9mas#fonctionnement)
    - [Schémas utiles](https://github.com/Hellisse/SmartShade/wiki/08-Architecture---Sch%C3%A9mas#sch%C3%A9mas-utiles-)
-9. [Testing]https://github.com/Hellisse/SmartShade/wiki/9.-Testing-%E2%80%90-A-COMPLETER) [ENCORE A COMPLETER] 
+9. [Testing](https://github.com/Hellisse/SmartShade/wiki/9.-Testing-%E2%80%90-A-COMPLETER) [ENCORE A COMPLETER] 
    - [Tests Unitaires]
    - [Tests d'intégration]
    - [Tests End2End]
