@@ -15,3 +15,10 @@ Lien vers l'attribution des Us perso
 * Lien vers la branch : [Branch](https://github.com/Hellisse/SmartShade/tree/Mickael)
 * Lien vers les commits : [Commits](https://github.com/Hellisse/SmartShade/commits/Mickael/)
 * Lien vers la vidéo : [Video](https://ephec.sharepoint.com/sites/Projetdintgrationtudiants2023-G6-VoletsTemprature/_layouts/15/stream.aspx?id=%2Fsites%2FProjetdintgrationtudiants2023%2DG6%2DVoletsTemprature%2FDocuments%20partages%2FG6%2DSmartShade%20%28volets%20automatiques%29%2FUS%20individuelle%20Mickael%20Parfondry%2D20231207%5F034949%2DEnregistrement%20de%20la%20r%C3%A9union%2Emp4&referrer=StreamWebApp%2EWeb&referrerScenario=AddressBarCopied%2Eview)
+
+## Us personnelle Gaëtan Crabeels
+
+* Lien vers le backlog : [US 05](https://github.com/Hellisse/SmartShade/issues/38)
+* Lien vers la branch : [Branch](https://github.com/Hellisse/SmartShade/tree/Gaëtan)
+* Lien vers les commits : [Commits](https://github.com/Hellisse/SmartShade/commits/Gaëtan)
+* Lien vers la vidéo : [Video](https://ephec.sharepoint.com/:v:/r/sites/Projetdintgrationtudiants2023-G6-VoletsTemprature/Documents%20partages/G6-SmartShade%20(volets%20automatiques)/US%20Perso%20-%20Ga%C3%ABtan%20CRABEELS.mp4?csf=1&web=1&e=yiQXrh)
