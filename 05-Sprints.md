@@ -106,7 +106,7 @@ Il se peut qu'à ce stade-ci, nous aurions besoin d'un peu plus de réunions que
 ### Responsable Oscar Misson
 
 <details>
-<summary> A. Sprint Planning Meeting (+resp) : </summary></br>
+<summary> A. Sprint Planning Meeting (Oscar Misson) : </summary></br>
 
 Organisation du sprint de 3 semaines : 
 Retard à rattraper, les pièces arduino sont arrivées, il faut commencer leur prise en main.
@@ -133,7 +133,7 @@ Une fois que la version est stable, push sur dev puis master.
 </details>
 
 <details>
-<summary> B. Daily Scrum Meeting (+resp) : </summary></br> 
+<summary> B. Daily Scrum Meeting (Oscar Misson) : </summary></br> 
 
 * But du sprint : finir les Us
 * Chacun travaille de son côté
@@ -146,7 +146,7 @@ Une fois que la version est stable, push sur dev puis master.
 </details>
 
 <details>
-<summary> C. Sprint Review (+resp) : </summary></br>
+<summary> C. Sprint Review (Oscar Misson) : </summary></br>
 
 * Comment s'est passé la démo : nous sommes en retard sur le sprint. Il nous faut plus de fonctionnalités en front.
 * Les attentes du client sont elles validées  : Non, il y a un retard
@@ -157,7 +157,7 @@ Une fois que la version est stable, push sur dev puis master.
 </details>
 
 <details>
-<summary> D. Sprint Retrospective (+resp) : </summary></br>
+<summary> D. Sprint Retrospective (Oscar Misson) : </summary></br>
 
 Il y a eu un manque de communication durant ce sprint. 
 Nous devons plus communiquer sur ce que chacun fait. Et se focaliser sur les us.
