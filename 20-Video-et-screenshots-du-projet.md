@@ -76,8 +76,4 @@ https://github.com/Hellisse/SmartShade/assets/75579209/d1841072-298a-4f68-bfe7-6
 
 </details>
 
-### Us perso Oscar 
-
-
-https://github.com/Hellisse/SmartShade/assets/75579209/4f36d42e-f615-45e0-bb2e-b4d5bed149bb
 
