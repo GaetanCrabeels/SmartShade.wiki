@@ -46,7 +46,7 @@
 11. [Déploiement et Devops](https://github.com/Hellisse/SmartShade/wiki/12-D%C3%A9ploiement-et-Devops)
 12. [GDPR](https://github.com/Hellisse/SmartShade/wiki/13-GDPR)
 13. [RSE](https://github.com/Hellisse/SmartShade/wiki/13.-RSE)
-14. [À mettre en avant] [ENCORE A COMPLETER] 
+14. [À mettre en avant](https://github.com/Hellisse/SmartShade/wiki/15-A-mettre-en-avant) [ENCORE A COMPLETER] 
 15. [Manuel d'installation](https://github.com/Hellisse/SmartShade/wiki/15-Manuel-d'installation)
 16. [Ressources](https://github.com/Hellisse/SmartShade/wiki/16-Ressources)
 17. [Résumés personnels] [ENCORE A COMPLETER] 
