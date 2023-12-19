@@ -60,7 +60,21 @@ Menu de gestion des capteurs :
 
 </details>
 
-## Vidéo
+## Vidéos
+
+<details><summary>Moteur tournant grâce aux indiquations de la base de données (ouverture puis fermeture)</summary>
+<br>
+
+
+https://github.com/Hellisse/SmartShade/assets/75579209/1a4aae43-a955-4572-9ac4-bee5c3df653b
+
+</details>
+<details><summary>Premiers tests de la maquette</summary>
+<br>
+
+https://github.com/Hellisse/SmartShade/assets/75579209/d1841072-298a-4f68-bfe7-65a9d842d877
+
+</details>
 
 ### Us perso Oscar 
 
