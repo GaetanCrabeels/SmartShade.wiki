@@ -40,8 +40,8 @@
    - [Tests Unitaires](https://github.com/Hellisse/SmartShade/wiki/9.-Testing-%E2%80%90-A-COMPLETER#tests-unitaires)
    - [Tests d'intégration]
    - [Tests End2End]
-   - [Tests physiques]
-   - [Bilan]
+   - [Tests physiques](https://github.com/Hellisse/SmartShade/wiki/9.-Testing-%E2%80%90-A-COMPLETER#tests-physiques)
+   - [Bilan](https://github.com/Hellisse/SmartShade/wiki/9.-Testing-%E2%80%90-A-COMPLETER#Bilan)
 10. [Sécurité](https://github.com/Hellisse/SmartShade/wiki/10-S%C3%A9curit%C3%A9) [ENCORE A COMPLETER] 
 11. [Déploiement et Devops](https://github.com/Hellisse/SmartShade/wiki/12-D%C3%A9ploiement-et-Devops)
 12. [GDPR](https://github.com/Hellisse/SmartShade/wiki/13-GDPR)
