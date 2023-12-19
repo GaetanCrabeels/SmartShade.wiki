@@ -1,4 +1,4 @@
-[ENCORE A COMPLETER] 
+
 # Screenshots
 
 <details><summary>1. Page d'accueil</summary>
