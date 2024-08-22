@@ -37,8 +37,8 @@ Il respectera le règlement lié au RGPD afin de garantir une utilisation conven
 
 * ### [US-15 En tant qu'utilisateur, je souhaite que mes volets se ferment automatiquement lorsque la qualité de l'air extérieur est mauvaise, pour maintenir une bonne qualité de l'air intérieur.](https://github.com/Hellisse/SmartShade/issues/18)
 
-* ### [US-16 En tant qu'utilisateur, je souhaite pouvoir créer des profils personnalisés pour chaque pièce de ma maison, définissant des paramètres spécifiques d'ouverture et de fermeture des stores en fonction de la luminosité et de la température.](https://github.com/Hellisse/SmartShade/issues/50)(US-PERSO HENRI HEUNEN)
-* ### [US-17 En tant qu'administrateur, je souhaite avoir la possibilité de mettre à jour le logiciel du système de stores à distance pour bénéficier des dernières améliorations et fonctionnalités](https://github.com/Hellisse/SmartShade/issues/33)
+* ### [US-16  En tant qu'utilisateur, je souhaite pouvoir gérer l'ouverture de mes volets individuellement et par pièces afin d'avoir un contrôle manuel de mes volets.](https://github.com/Hellisse/SmartShade/issues/50)(US-PERSO HENRI HEUNEN)
+* ### [US-17 En tant qu'utilisateur, je souhaite pouvoir créer des profils personnalisés pour chaque pièce de ma maison, définissant des paramètres spécifiques d'ouverture et de fermeture des stores en fonction de la luminosité et de la température.](https://github.com/Hellisse/SmartShade/issues/33)(US-PERSO-AOUT HENRI HEUNEN
 
 * ### [US-18 En tant qu'administrateur, je souhaite pouvoir accéder à l'ordinateur contrôlant les volets afin de régler les problèmes et faire la maintenance](https://github.com/Hellisse/SmartShade/issues/21)
 
