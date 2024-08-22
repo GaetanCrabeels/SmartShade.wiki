@@ -34,4 +34,4 @@ Lien vers l'attribution des Us perso
 
 * Lien vers le backlog : [US 04](https://github.com/GaetanCrabeels/SmartShade/issues/33)
 * Lien vers les commits : [Commits](https://github.com/GaetanCrabeels/SmartShade/commit/f36261a09b950e52fd03bc077f9cec127474cfcf)
-* Lien vers la vidéo : [Video](
+* Lien vers la vidéo : [Video](https://ephec.sharepoint.com/:v:/s/test60/EVSkKCHlAAxHu9Fua_kbLI4BjGP-3UZNnVhGXyGCJBdLnQ?e=pQvLv7&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D)
