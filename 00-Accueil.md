@@ -18,7 +18,7 @@ Oscar MISSON | MissonO | [US05](https://github.com/Hellisse/SmartShade/issues/16
 Aout
 Nom | Pseudo GitHub | User Story implémentée 
 --- | ------------- | ------------------- 
-Henri HEUNEN | hheunen |
+Henri HEUNEN | hheunen | [US17](https://github.com/GaetanCrabeels/SmartShade/issues/33)
 ----
 
 ## Liens utiles 
