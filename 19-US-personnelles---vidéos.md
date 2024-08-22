@@ -30,7 +30,7 @@ Lien vers l'attribution des Us perso
 * Lien vers les commits : [Commits](https://github.com/Hellisse/SmartShade/commits/El-Ajmi)
 * Lien vers la vidéo : [Video](https://ephec.sharepoint.com/:v:/r/sites/Projetdintgrationtudiants2023-G6-VoletsTemprature/Documents%20partages/G6-SmartShade%20(volets%20automatiques)/US%20Perso%20MOSBAH%20El-Ajmi.mp4?csf=1&web=1&e=39f7pw)
 
-## Us personnelle Aout Henri heunen :
+## Us personnelle Aout Henri Heunen :
 
 * Lien vers le backlog : [US 04](https://github.com/GaetanCrabeels/SmartShade/issues/33)
 * Lien vers les commits : [Commits](https://github.com/GaetanCrabeels/SmartShade/commit/f36261a09b950e52fd03bc077f9cec127474cfcf)
