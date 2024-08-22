@@ -49,6 +49,5 @@
 14. [À mettre en avant](https://github.com/Hellisse/SmartShade/wiki/15-A-mettre-en-avant) 
 15. [Manuel d'installation](https://github.com/Hellisse/SmartShade/wiki/15-Manuel-d'installation)
 16. [Ressources](https://github.com/Hellisse/SmartShade/wiki/16-Ressources)
-17. [Résumés personnels] [ENCORE A COMPLETER] 
 18. [US personnelles](https://github.com/Hellisse/SmartShade/wiki/19-US-personnelles---vid%C3%A9os)
 19. [Vidéo + Screenshots](https://github.com/Hellisse/SmartShade/wiki/20-Video-et-screenshots-du-projet)
