@@ -42,13 +42,13 @@
    - [Tests End2End]
    - [Tests physiques](https://github.com/Hellisse/SmartShade/wiki/9.-Testing-%E2%80%90-A-COMPLETER#tests-physiques)
    - [Bilan](https://github.com/Hellisse/SmartShade/wiki/9.-Testing-%E2%80%90-A-COMPLETER#Bilan)
-10. [Sécurité](https://github.com/Hellisse/SmartShade/wiki/10-S%C3%A9curit%C3%A9) [ENCORE A COMPLETER] 
+10. [Sécurité](https://github.com/Hellisse/SmartShade/wiki/10-S%C3%A9curit%C3%A9)
 11. [Déploiement et Devops](https://github.com/Hellisse/SmartShade/wiki/12-D%C3%A9ploiement-et-Devops)
 12. [GDPR](https://github.com/Hellisse/SmartShade/wiki/13-GDPR)
 13. [RSE](https://github.com/Hellisse/SmartShade/wiki/13.-RSE)
-14. [À mettre en avant](https://github.com/Hellisse/SmartShade/wiki/15-A-mettre-en-avant) [ENCORE A COMPLETER] 
+14. [À mettre en avant](https://github.com/Hellisse/SmartShade/wiki/15-A-mettre-en-avant) 
 15. [Manuel d'installation](https://github.com/Hellisse/SmartShade/wiki/15-Manuel-d'installation)
 16. [Ressources](https://github.com/Hellisse/SmartShade/wiki/16-Ressources)
 17. [Résumés personnels] [ENCORE A COMPLETER] 
-18. [US personnelles](https://github.com/Hellisse/SmartShade/wiki/19-US-personnelles---vid%C3%A9os) [ENCORE A COMPLETER] 
+18. [US personnelles](https://github.com/Hellisse/SmartShade/wiki/19-US-personnelles---vid%C3%A9os)
 19. [Vidéo + Screenshots](https://github.com/Hellisse/SmartShade/wiki/20-Video-et-screenshots-du-projet)
