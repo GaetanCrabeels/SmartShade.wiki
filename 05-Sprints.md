@@ -271,3 +271,47 @@ Organisation du sprint de 2 semaines :
 * Oscar s'est occupé des données sensibles en les sécurisant via le hashage.
 
 </details>
+
+
+## Sprint 5 :
+
+### Responsable Henri Heunen
+
+<details>
+<summary> A. Sprint Planning Meeting (+resp) : </summary></br>
+
+Organisation du sprint de 2 mois : 
+Mis en place de la suite du projet. Définition de l'us que je vais produire, et amélioration de mon ancienne us perso
+
+Organisation et poids des Us du sprint : 
+(poids sur 10, 1 = us rapide, 10 = us longue)
+* US 16 2
+*US 17 6
+
+Vélocité = 8
+
+</details>
+
+<details>
+<summary> B. Daily Scrum Meeting (+resp) : </summary></br> 
+
+
+* But du sprint : finir mon Us perso de janvier et celle de aout
+* Actualisation du Wiki github 
+
+</details>
+
+<details>
+<summary> C. Sprint Review (+resp) : </summary></br>
+
+
+* US 16 et 17 bien complétés
+
+</details>
+
+<details>
+<summary> D. Sprint Retrospective (+resp) : </summary></br>
+* Petit problème pour le prototype qui ne fonctionne plus a cause de la carte arduino défectueuse puis l'achat d'une carte Arduino sans puce wifi.
+
+
+</details>
