@@ -15,6 +15,9 @@ Gaëtan CRABEELS | Hellisse | [US02](https://github.com/Hellisse/SmartShade/issu
 Oscar MISSON | MissonO | [US05](https://github.com/Hellisse/SmartShade/issues/16)
 
 ----
+Aout
+Nom | Pseudo GitHub | User Story implémentée 
+Henri HEUNEN | hheunen | ------------------- 
 
 ## Liens utiles 
 
